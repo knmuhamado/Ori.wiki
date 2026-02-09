@@ -112,20 +112,24 @@ Link: https://www.figma.com/proto/fHob1yOHarDgBTVkYf4pYz/App-proyecto-2?node-id=
 
 
 Pantalla de inicio: 
+
 <img width="440" height="956" alt="iPhone 16   17 Pro Max - 1" src="https://github.com/user-attachments/assets/d1dbe02a-8488-4ddb-83d4-cee4cba60b4a" />
 
 
 
 Busqueda ruta:
+
 <img width="440" height="956" alt="iPhone 16   17 Pro Max - 2" src="https://github.com/user-attachments/assets/8883f7f9-69b2-444a-bc78-f715e16c0238" />
 
 
 
 Selección opción cámara: 
+
 <img width="440" height="956" alt="iPhone 16   17 Pro Max - 4" src="https://github.com/user-attachments/assets/b9affd5c-5c70-4707-90d0-97a901125496" />
 
 
 Llegada destino: 
+
 <img width="440" height="956" alt="iPhone 16   17 Pro Max - 3" src="https://github.com/user-attachments/assets/63160992-22e2-4a37-9b69-a266cc031749" />
 
 
