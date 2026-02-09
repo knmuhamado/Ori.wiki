@@ -32,6 +32,14 @@
 
 ### Backlog
 
+-HU-01.Como usuario, quiero recibir una vibración en el celular cuando llegue al final de mi destino, para no pasarme del lugar al que me dirijo. 
+
+-HU-02.Como usuario, quiero conocer en todo momento las ubicaciones cercanas a mí, para ubicarme en el entorno y comprender el espacio que me rodea. 
+
+-HU-03.Como usuario, quiero acceder a la información principal de los lugares disponibles, para poder decidir de forma autónoma cuál será el destino al que quiero ir. 
+
+-HU-04.Como usuario, quiero poder ampliar la información de cada destino, para conocerlo mejor antes de ir por curiosidad o por duda. 
+
 ### Sprint 1 Planning
 
 # Diseño de la Arquitectura
