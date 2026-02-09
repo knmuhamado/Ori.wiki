@@ -10,7 +10,7 @@
 |--------------------------|---------------------------|------|---------------------------|
 | Kadiha Nahir Muhamad Orta | knmuhamado@eafit.edu.co    | <img src="https://github.com/user-attachments/assets/9e939042-4a82-4629-adb6-54047f3beb37" width="120"> | Analista / Scrum Master |
 | Johan Samuel Rico Nivia | jsricon@eafit.edu.co | <img src="https://github.com/user-attachments/assets/f68e8f1a-5f82-48cb-b8d3-b9a55225175f" width="120"> | Backend/Frontend Developer |
-|                          |                           |      |                           |
+| Laura Restrepo Berrio |  lrestrepb1@eafit.edu.co |      | Backend Developer/Tester  |
 |                          |                           |      |                           |
 |                          |                           |      |                           |
 
@@ -37,6 +37,14 @@
 # Diseño de la Arquitectura
 
 ## Alcance
+
+El sistema propuesto corresponde a una aplicación móvil orientada a apoyar la orientación y movilidad de personas ciegas dentro del campus universitario, facilitando la construcción de un mapa mental del entorno mediante estímulos auditivos y sensoriales. El alcance del MVP se centra en proveer funcionalidades esenciales que permitan al usuario ubicarse, desplazarse y tomar decisiones informadas dentro de espacios conocidos de la universidad.
+La aplicación permitirá identificar puntos de referencia relevantes del campus y comunicarlos al usuario a través de indicaciones por voz. Asimismo, ofrecerá la generación de rutas guiadas entre ubicaciones seleccionadas, brindando instrucciones paso a paso basadas en bloques o tramos, acompañadas de retroalimentación auditiva y vibratoria durante el recorrido, incluyendo señales de inicio y finalización de ruta.
+El sistema incorporará el uso de la cámara del dispositivo y servicios de reconocimiento disponibles para apoyar la detección de obstáculos presentes en el entorno inmediato, con el fin de alertar al usuario sobre posibles riesgos durante el desplazamiento. Estas capacidades podrán apoyarse en tecnologías existentes de reconocimiento y visión por computador, priorizando soluciones que faciliten la implementación y mejoren la experiencia del usuario.
+La aplicación realizará consultas geoespaciales del campus universitario mediante servicios de mapas digitales, permitiendo identificar ubicaciones cercanas, opciones de destino dentro de un radio determinado y rutas accesibles. Adicionalmente, se gestionarán preferencias básicas del usuario relacionadas con accesibilidad, tales como volumen de audio y patrones de vibración, las cuales podrán almacenarse de forma local para personalizar la experiencia.
+
+El alcance del MVP se limita a escenarios de uso dentro del campus universitario y a un conjunto controlado de funcionalidades orientadas a la orientación y movilidad. El sistema se concibe como una base evolutiva que podrá ser extendida en futuras versiones para incorporar nuevas capacidades, integraciones y mejoras en reconocimiento, navegación y experiencia de usuario, sin comprometer la simplicidad y enfoque inicial del producto mínimo viable.
+
 
 ## Dimensiones del sistema y Requisiton no funcionales
 
