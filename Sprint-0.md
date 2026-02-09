@@ -40,6 +40,14 @@
 
 -HU-04.Como usuario, quiero poder ampliar la información de cada destino, para conocerlo mejor antes de ir por curiosidad o por duda. 
 
+-HU-05.Como usuario, quiero recibir alertas por voz sobre obstáculos cercanos, para desplazarme de forma más segura.
+
+-HU-06.Como usuario, quiero que la aplicación funcione correctamente con el lector de pantalla, para poder interactuar con ella sin apoyo visual.
+
+-HU-07.Como usuario, quiero ser notificado cuando pierda la conexión a internet, para saber las limitaciones de la información que recibiré.
+
+-HU-08.Como usuario, quiero que la aplicación almacene información de navegación, para seguir recibiendo orientación aun sin conexión estable.
+
 ### Sprint 1 Planning
 
 # Diseño de la Arquitectura
