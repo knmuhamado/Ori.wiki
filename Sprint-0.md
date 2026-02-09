@@ -11,7 +11,7 @@
 | Kadiha Nahir Muhamad Orta | knmuhamado@eafit.edu.co    | <img src="https://github.com/user-attachments/assets/9e939042-4a82-4629-adb6-54047f3beb37" width="120"> | Analista / Scrum Master |
 | Johan Samuel Rico Nivia | jsricon@eafit.edu.co | <img src="https://github.com/user-attachments/assets/f68e8f1a-5f82-48cb-b8d3-b9a55225175f" width="120"> | Backend/Frontend Developer |
 | Laura Restrepo Berrio |  lrestrepb1@eafit.edu.co |      | Backend Developer/Tester  |
-| Moises Arturo Vergara Garces | mavergara2@eafit.edu.co |  ![FOTOGRAFÍA JPG](https://github.com/user-attachments/assets/c5deb02b-e6e0-45a5-8b33-8032a93a6a1a) | Frontend Developer |
+| Moises Arturo Vergara Garces | mavergara2@eafit.edu.co |  ![FOTOGRAFÍA JPG](https://github.com/user-attachments/assets/c5deb02b-e6e0-45a5-8b33-8032a93a6a1a) width="120" | Frontend Developer |
 |                          |                           |      |                           |
 
 ### Público objetivo y contexto
