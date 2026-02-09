@@ -40,13 +40,23 @@
 
 -HU-04.Como usuario, quiero poder ampliar la información de cada destino, para conocerlo mejor antes de ir por curiosidad o por duda. 
 
--HU-05.Como usuario, quiero recibir alertas por voz sobre obstáculos cercanos, para desplazarme de forma más segura.
+-HU-05.Como usuario, quiero recibir indicaciones por voz paso a paso durante el recorrido, para desplazarme de forma segura sin necesidad de usar la pantalla del celular.
 
--HU-06.Como usuario, quiero que la aplicación funcione correctamente con el lector de pantalla, para poder interactuar con ella sin apoyo visual.
+-HU-06.Como usuario, quiero recibir confirmaciones por voz cuando vaya por el camino correcto, para sentirme seguro de que sigo la ruta adecuada.
 
--HU-07.Como usuario, quiero ser notificado cuando pierda la conexión a internet, para saber las limitaciones de la información que recibiré.
+-HU-07.Como usuario, quiero seleccionar un destino dentro de la universidad, para que el sistema me guíe hasta ese lugar.
 
--HU-08.Como usuario, quiero que la aplicación almacene información de navegación, para seguir recibiendo orientación aun sin conexión estable.
+-HU-08.Como usuario, quiero conocer la distancia aproximada que falta para llegar al destino, para tener una idea del progreso del recorrido.
+
+-HU-09.Como usuario, quiero que el sistema genere rutas dentro de la universidad, para poder desplazarme de un lugar a otro de forma guiada.
+
+-HU-10.Como usuario, quiero recibir alertas por voz sobre obstáculos cercanos, para desplazarme de forma más segura.
+
+-HU-11.Como usuario, quiero que la aplicación funcione correctamente con el lector de pantalla, para poder interactuar con ella sin apoyo visual.
+
+-HU-12.Como usuario, quiero ser notificado cuando pierda la conexión a internet, para saber las limitaciones de la información que recibiré.
+
+-HU-13.Como usuario, quiero que la aplicación almacene información de navegación, para seguir recibiendo orientación aun sin conexión estable.
 
 ### Sprint 1 Planning
 
