@@ -10,7 +10,7 @@
 |--------------------------|---------------------------|------|---------------------------|
 | Kadiha Nahir Muhamad Orta | knmuhamado@eafit.edu.co    | <img src="https://github.com/user-attachments/assets/9e939042-4a82-4629-adb6-54047f3beb37" width="120"> | Analista / Scrum Master |
 | Johan Samuel Rico Nivia | jsricon@eafit.edu.co | <img src="https://github.com/user-attachments/assets/f68e8f1a-5f82-48cb-b8d3-b9a55225175f" width="120"> | Backend/Frontend Developer |
-| Laura Restrepo Berrio |  lrestrepb1@eafit.edu.co |      | Backend Developer/Tester  |
+| Laura Restrepo Berrio |  lrestrepb1@eafit.edu.co |<img width="120" src= "https://github.com/user-attachments/assets/09d79e6f-758a-49e5-ac9d-a9b7c3d8ef41"/> | Backend Developer/Tester  |
 | Moises Arturo Vergara Garces | mavergara2@eafit.edu.co | <img width="120" height="160" alt="FOTOGRAFÍA" src="https://github.com/user-attachments/assets/6023f1fc-777b-4861-8080-b876a7358fd4" /> | Frontend Developer/Tester |
 | Ginna Alejandra Valencia Macuacé | gavalencim@eafit.edu.co |      | Backend Developer/Analista UX |
 
