@@ -109,6 +109,12 @@ Accesibilidad: Principios y características que permiten que un sistema sea usa
 
 -HU-17.Como usuario, quiero recibir información sonora sobre puntos de referencia importantes durante el recorrido, para fortalecer mi comprensión del entorno y construir un mejor mapa mental.
 
+-HU-18.Como usuario, quiero recibir alertas hápticas cuando me acerque a obstáculos importantes, para reaccionar a tiempo y desplazarme de forma segura.
+
+-HU-19.Como usuario, quiero guardar destinos frecuentes dentro de la aplicación, para acceder rápidamente a rutas que utilizo de manera recurrente.
+
+-HU-20.Como usuario, quiero recibir información sonora sobre puntos de referencia durante el recorrido, para fortalecer mi comprensión del entorno y construir un mapa mental.
+
 ### Sprint 1 Planning
 
 # Diseño de la Arquitectura
