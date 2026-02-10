@@ -67,6 +67,14 @@ Accesibilidad: Principios y características que permiten que un sistema sea usa
 
 -RF-08. El sistema deberá notificar al usuario cuando se desvíe de la ruta sugerida y generar nuevas indicaciones para retomar el camino correcto o recalcular la ruta.
 
+-RF-09. El sistema deberá obtener y actualizar la ubicación del usuario en tiempo real mediante el uso del GPS del dispositivo móvil.
+
+-RF-10. El sistema deberá detectar la pérdida de conexión a internet y notificar al usuario mediante un mensaje de voz.
+
+-RF-11. El sistema deberá permitir el uso de información de navegación básica almacenada localmente cuando no haya conexión a internet.
+
+-RF-12. El sistema deberá integrarse con el lector de pantalla del dispositivo para permitir la navegación completa de la aplicación sin apoyo visual.
+
 ### Análisis de la competencia
 
 1. Lazarillo
