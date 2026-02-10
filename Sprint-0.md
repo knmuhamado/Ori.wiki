@@ -95,7 +95,7 @@ Como evidencias de este proceso, se cuenta con una carpeta de Google Drive adjun
 
 -El registro fotográfico de la reunión de Planning Poker. 
 
-Link carpeta de Google Drive:
+Link carpeta de Google Drive: https://drive.google.com/drive/folders/1Fo4IS1w_QvT6oor_RHIQ0SdQdbNACJEU?usp=sharing
 
 ### Análisis de la competencia
 
