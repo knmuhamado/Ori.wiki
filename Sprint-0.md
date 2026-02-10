@@ -18,20 +18,34 @@
 
 El público objetivo del proyecto son las personas ciegas o con discapacidad visual severa que transitan por la universidad, ya sea de manera habitual o esporádica. La movilidad autónoma, en general, representa un reto para estas personas, principalmente en entornos desconocidos a los que se acude por primera vez. Aunque muchos espacios cuentan con elementos de accesibilidad como baldosas podotáctiles, y la asequibilidad creciente de aplicaciones de mapas, en la práctica, persisten dificultades como declives, pendientes, caminos estrechos, alta afluencia de personas, y otros obstáculos impredecibles que limitan la movilidad e independencia de estas personas.
 
-Adicionalmente, las actuales soluciones tecnológicas se quedan cortas a la hora de presentar detalles precisos en entornos cerrados, lo que reduce su efectividad como herramientas de orientación. Si bien, Las personas ciegas o con discapacidad visual, suelen apoyarse en su memoria espacial o referencias sensoriales no sistematizadas, estos métodos requieren de cierto proceso de aprendizaje que no garantiza la plena autonomía de las mismas dentro del campus U\universitario.
+Adicionalmente, las actuales soluciones tecnológicas se quedan cortas a la hora de presentar detalles precisos en entornos cerrados, lo que reduce su efectividad como herramientas de orientación. Si bien, Las personas ciegas o con discapacidad visual, suelen apoyarse en su memoria espacial, creando mapas mentales, o con referencias sensoriales no sistematizadas, estos métodos requieren de cierto proceso de aprendizaje que no garantiza la plena autonomía de las mismas dentro del campus universitario.
 
 Como consecuencia, surge la necesidad de desarrollar una aplicación móvil accesible que facilite la orientación y el desplazamiento autónomo de las personas ciegas dentro de la universidad, haciendo uso de estímulos auditivos y sensoriales para proporcionar información espacial clara y precisa que no solo sea una guía espacial sino también un elemento para fortalecer y acelerar el proceso de aprendizaje espacial y el uso de la memoria espacial.
 
 ### Descripción del proceso de interacción
 
-1. Inicio de la aplicación
-2. Exploración del entorno
-3. Selección de destino
-4. Generación y seguimiento de la ruta
-5. Retroalimentación de la ruta
-6. Finalización de la ruta
+1. Inicio de la aplicación: La app se inicia y con un estímulo (Audio o vibración) confirma que está activa.
+2. Exploración del entorno: La app detecta la ubicación inicial y anuncia uno o varios puntos de referencia cercanos en un radio determinado con su respectiva descripción.
+3. Selección de destino: La app da la opción al usuario de elegir un destino por medio de voz o gestos, además, la app debe pedir la confirmación del mismo para crear la ruta.
+4. Generación y seguimiento de la ruta: La app genera una ruta óptima considerando accesibilidad y obstáculos estáticos. La app indica la ruta al usuario verificando siempre la ubicación en tiempo real para actualizar las indicaciones según el destino.
+5. Retroalimentación de la ruta: La app indica por medio de voz o retroalimentación háptica la existencia de obstáculos dinámicos. Además, en caso de que el usuario se desvíe del camino trazado, la app deberá indicarlo y ayudar al usuario a volver al camino o generar otra ruta para el destino.
+6. Finalización de la ruta: La app anuncia el fin del recorrido con retroalimentación háptica o voz.
 
 ### Glosario de términos
+
+Mapa mental: Representación cognitiva que una persona ciega construye del espacio a partir de experiencias sensoriales, sonidos, referencias y recorridos previos.
+
+Punto de referencia: Elemento físico reconocible (bloque, fuente, escalera, entrada) que sirve para ubicarse o confirmar posición.
+
+Retroalimentación háptica: Comunicación mediante vibraciones del dispositivo para indicar eventos importantes (inicio, fin, alertas).
+
+Radio de exploración: Distancia configurable alrededor del usuario para consultar lugares cercanos.
+
+Obstáculo dinámico: Elemento cambiante en el entorno, como personas u objetos móviles.
+
+Obstáculo estático: Elemento fijo del entorno, como muros, columnas, escaleras o mobiliario.
+
+Accesibilidad: Principios y características que permiten que un sistema sea usable por personas con discapacidades.
 
 ## Sección 2. Determinación de necesidades
 
