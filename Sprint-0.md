@@ -159,7 +159,7 @@ La aplicación realizará consultas geoespaciales del campus universitario media
 El alcance del MVP se limita a escenarios de uso dentro del campus universitario y a un conjunto controlado de funcionalidades orientadas a la orientación y movilidad. El sistema se concibe como una base evolutiva que podrá ser extendida en futuras versiones para incorporar nuevas capacidades, integraciones y mejoras en reconocimiento, navegación y experiencia de usuario, sin comprometer la simplicidad y enfoque inicial del producto mínimo viable.
 
 
-## Dimensiones del sistema y Requisiton no funcionales
+## Dimensiones del sistema y Requisitos no funcionales
 
 ## Modelado del dominio
 
