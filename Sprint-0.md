@@ -193,6 +193,8 @@ El alcance del MVP se limita a escenarios de uso dentro del campus universitario
 
 ## Modelado del dominio
 
+<img width="1082" height="1027" alt="image" src="https://github.com/user-attachments/assets/ee4219e8-ef32-44d6-8a42-dfaa4d58a695" />
+
 ## Descripción de los componentes
 
 **Núcleo de Aplicación**  
