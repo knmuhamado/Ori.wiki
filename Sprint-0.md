@@ -4,6 +4,10 @@
 
 ### Descripción del problema y solución de Software
 
+Las personas ciegas o con discapacidad visual severa enfrentan dificultades significativas para desplazarse de manera autónoma e independiente dentro de espacios  amplios y dinámicos, como el campus de la Universidad EAFIT. La orientación para estas personas en este tipo de entornos, depende en gran medida de la construcción de mapas mentales a partir de referencias espaciales y estímulos sensoriales, los cuales no siempre son suficientes o consistentes, especialmente cuando se trata de espacios cerrados, rutas nuevas o cambios frecuentes en la infraestructura y el flujo de personas.
+
+Como respuesta a esta problemática, se propone el desarrollo de una aplicación móvil orientada a facilitar la ubicación y el desplazamiento autónomo de personas ciegas o con discapacidad visual dentro de la Universidad EAFIT. La solución se centra en el uso de retroalimentación auditiva y háptica para comunicar información espacial clara, progresiva y contextualizada, permitiendo al usuario comprender el entorno y construir de manera más efectiva su mapa mental del campus, para facilitar su independencia y autonomía en la exploración del campus.
+
 ### Personas y roles del proyecto
 
 | Nombre                   | Correo institucional      | Foto | Rol |
