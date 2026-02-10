@@ -192,6 +192,37 @@ Diferenciador de la propuesta: Aunque Google Maps es una herramienta generalista
 
 ### Sprint 1 Planning
 
+Para el Sprint 1 se definió la ejecución de un conjunto de historias priorizadas, teniendo como enfoque principal el desarrollo de funcionalidades relacionadas con la generación de rutas y la gestión de permisos iniciales del sistema, los cuales constituyen la base operativa de la aplicación. 
+
+Las historias seleccionadas para este sprint están orientadas a construir el núcleo funcional del producto, permitiendo establecer la arquitectura inicial de navegación, accesibilidad y orientación dentro del campus universitario. Algunas de estas historias, como la integración del mapa institucional, se consideran sujetas a validación técnica, ya que es necesario verificar la disponibilidad de acceso al mapa oficial o, en su defecto, definir alternativas viables. De igual forma, se realizará una revisión de la coherencia y consistencia del mapa actualmente disponible. 
+
+Las historias incluidas en este sprint cuentan con tareas y criterios de aceptación claramente definidos, alineados con su descripción funcional, lo que permite una planificación, desarrollo y evaluación estructurada del avance del sistema. 
+
+HU-01 -Notificación de llegada al destino 
+
+HU-02 -Lugares cercanos en tiempo real 
+
+HU-03 -Información principal de los lugares 
+
+HU-05 -Indicaciones por voz 
+
+HU-07 -Seleccionar destino 
+
+HU-09 -Rutas en la universidad 
+
+HU-11 -Integración con lector de pantalla 
+
+HU-19- Mapa oficial del campus 
+
+HU-20 -Estructura interna de bloques 
+
+HU-24 -Permisos de cámara  
+
+HU-25 -Permisos de audio 
+
+Link del Backlog: 
+https://github.com/users/knmuhamado/projects/2/views/1 
+
 # Diseño de la Arquitectura
 
 ## Alcance
