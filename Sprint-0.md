@@ -59,6 +59,14 @@ Accesibilidad: Principios y características que permiten que un sistema sea usa
 
 -RF-04. El sistema deberá ofrecer la opción de ampliar la información de un lugar seleccionado; en caso de no seleccionarse dicha opción, no se generarán cambios en la interfaz, y en caso afirmativo, se mostrará una descripción corta del edificio o ubicación y su utilidad.
 
+-RF-05. El sistema deberá permitir al usuario seleccionar un destino dentro del campus universitario mediante comandos de voz o gestos accesibles, con el fin de facilitar la interacción sin necesidad de apoyo visual.
+
+-RF-06. El sistema deberá proporcionar indicaciones paso a paso por medio de mensajes de voz durante el recorrido, para guiar al usuario de forma segura hasta su destino.
+
+-RF-07. El sistema deberá alertar al usuario mediante audio cuando se detecte un obstáculo cercano en su trayectoria, con el objetivo de reducir riesgos durante el desplazamiento.
+
+-RF-08. El sistema deberá notificar al usuario cuando se desvíe de la ruta sugerida y generar nuevas indicaciones para retomar el camino correcto o recalcular la ruta.
+
 ### Análisis de la competencia
 
 ## Sección 3. User Story Mapping y Backlog del producto
