@@ -75,6 +75,28 @@ Accesibilidad: Principios y características que permiten que un sistema sea usa
 
 -RF-12. El sistema deberá integrarse con el lector de pantalla del dispositivo para permitir la navegación completa de la aplicación sin apoyo visual.
 
+La definición de los requisitos funcionales se realizó a través de un proceso estructurado, desarrollado en varias etapas y utilizando diferentes técnicas. 
+
+La primera fase se llevó a cabo el martes 3 de febrero, durante el horario de clase, con la participación de todos los miembros del equipo. En esta sesión se utilizó como técnica principal la lluvia de ideas, con el objetivo de identificar las necesidades iniciales del sistema, definir las funcionalidades más relevantes y plantear dudas clave relacionadas con el comportamiento del usuario, como el tipo de indicaciones preferidas por el público objetivo y las formas de interacción más accesibles. 
+
+De manera complementaria, se realizó un proceso de análisis de aplicaciones similares, en el cual se estudiaron herramientas existentes como Lazarillo y BlindSquare, con el fin de comprender su funcionamiento, identificar buenas prácticas y detectar limitaciones. Este análisis permitió tomar dichas aplicaciones como referencia, no para replicarlas, sino para proponer mejoras basadas en las dificultades observadas en su uso real. 
+
+Posteriormente, el viernes, se llevó a cabo un encuentro directo con el usuario, mediante una entrevista estructurada, donde se obtuvo retroalimentación directa a las preguntas planteadas por el equipo. Esta interacción permitió validar, ajustar y descartar funcionalidades, así como tomar decisiones clave de diseño, como la no integración de un lector de pantalla propio y la dependencia del lector nativo del sistema operativo. 
+
+Finalmente, para la organización, priorización y valoración de las historias de usuario, se utilizó la técnica de Planning Poker, desarrollada en una videollamada con todos los integrantes del equipo. Esta técnica permitió estimar el valor y el esfuerzo de las historias, identificar las más relevantes y definir las tareas prioritarias para el siguiente sprint. 
+
+Como evidencias de este proceso, se cuenta con una carpeta de Google Drive adjunta en esta wiki, que contiene: 
+
+-El documento borrador con la actividad desarrollada en clase. 
+
+-El video tomado de la persona ciega mostrando el uso de su dispositivo. 
+
+-Un acta con las recomendaciones y comentarios de la persona ciega para la aplicación a desarrollar.  
+
+-El registro fotográfico de la reunión de Planning Poker. 
+
+Link carpeta de Google Drive:
+
 ### Análisis de la competencia
 
 1. Lazarillo
