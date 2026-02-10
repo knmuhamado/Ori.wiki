@@ -171,9 +171,20 @@ Diferenciador de la propuesta: Aunque Google Maps es una herramienta generalista
 
 -HU-18.Como usuario, quiero recibir alertas hápticas cuando me acerque a obstáculos importantes, para reaccionar a tiempo y desplazarme de forma segura.
 
--HU-19.Como usuario, quiero guardar destinos frecuentes dentro de la aplicación, para acceder rápidamente a rutas que utilizo de manera recurrente.
+-HU-19. Como usuario, quiero que la aplicación se conecte con el mapa oficial de la universidad, para ubicar correctamente los bloques y las rutas principales dentro del campus.
 
--HU-20.Como usuario, quiero recibir información sonora sobre puntos de referencia durante el recorrido, para fortalecer mi comprensión del entorno y construir un mapa mental.
+-HU-20. Como usuario, quiero poder visualizar la estructura interna de los bloques (pisos y niveles), para comprender la organización vertical de los edificios.
+
+-HU-21. Como usuario, quiero que la aplicación use la cámara para identificar pisos y niveles del edificio, para orientarme correctamente en espacios interiores.
+
+-HU-22. Como usuario, quiero que la aplicación use la cámara para identificar salones y puertas, para encontrar espacios específicos dentro de los bloques.
+
+-HU-23. Como usuario, quiero que la aplicación detecte personas en el entorno mediante la cámara, para desplazarme de forma más segura.
+
+-HU-24. Como usuario, quiero que la aplicación solicite permiso para usar la cámara del celular,para poder utilizar las funciones de identificación de espacios, personas y entornos.
+
+-HU-25. Como usuario, quiero que la aplicación solicite permiso para usar el audio del celular, para poder recibir indicaciones por voz y alertas sonoras durante la navegación.
+
 
 ### Sprint 1 Planning
 
