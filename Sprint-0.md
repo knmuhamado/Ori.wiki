@@ -85,6 +85,14 @@ Accesibilidad: Principios y características que permiten que un sistema sea usa
 
 -HU-13.Como usuario, quiero que la aplicación almacene información de navegación, para seguir recibiendo orientación aun sin conexión estable.
 
+-HU-14.Como usuario, quiero recibir una notificación por voz cuando me desvíe de la ruta sugerida y las indicaciones pertinentes para poder corregir mi trayectoria y retomar el camino adecuado.
+
+-HU-15.Como usuario, quiero que la aplicación me permita guardar destinos frecuentes, para acceder rápidamente a rutas que utilizo de manera recurrente.
+
+-HU-16.Como usuario, quiero recibir indicaciones especiales al acercarme a entradas o salidas de edificios, para identificar correctamente los accesos disponibles.
+
+-HU-16.Como usuario, quiero recibir información sonora sobre puntos de referencia importantes durante el recorrido, para fortalecer mi comprensión del entorno y construir un mejor mapa mental.
+
 ### Sprint 1 Planning
 
 # Diseño de la Arquitectura
