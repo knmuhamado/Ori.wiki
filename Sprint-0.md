@@ -375,4 +375,7 @@ Llegada destino:
 
 ## Prueba de prototipo
 
+Link tabla Excel para mejor visualización: 
+https://eafit-my.sharepoint.com/:x:/g/personal/knmuhamado_eafit_edu_co/IQCPW7FVyQJbQql0EJZ6_akfAQjGjSVVIuLOFHs9iUVjWvA?e=mRLrsU
+
 
