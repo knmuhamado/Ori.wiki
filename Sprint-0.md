@@ -24,7 +24,7 @@ Como consecuencia, surge la necesidad de desarrollar una aplicación móvil acce
 
 ### Descripción del proceso de interacción
 
-1. Inicio de la aplicación: La app se inicia y con un estímulo (Audio o vibración) confirma que está activa.
+1. Inicio de la aplicación: La app se inicia y con un estímulo (audio o vibración) confirma que está activa.
 2. Exploración del entorno: La app detecta la ubicación inicial y anuncia uno o varios puntos de referencia cercanos en un radio determinado con su respectiva descripción.
 3. Selección de destino: La app da la opción al usuario de elegir un destino por medio de voz o gestos, además, la app debe pedir la confirmación del mismo para crear la ruta.
 4. Generación y seguimiento de la ruta: La app genera una ruta óptima considerando accesibilidad y obstáculos estáticos. La app indica la ruta al usuario verificando siempre la ubicación en tiempo real para actualizar las indicaciones según el destino.
