@@ -202,6 +202,71 @@ El alcance del MVP se limita a escenarios de uso dentro del campus universitario
 
 ## Dimensiones del sistema y Requisitos no funcionales
 
+
+### Dimensiones del sistema
+
+El sistema corresponde a una aplicación móvil de orientación y navegación accesible para personas con discapacidad visual dentro del campus universitario EAFIT, diseñada para funcionar en escenarios interiores y exteriores, con énfasis en confiabilidad, simplicidad y funcionamiento offline.
+
+#### Usuarios
+- El sistema está dirigido exclusivamente a personas con discapacidad visual.
+- Se estima un uso de entre **10 y 40 usuarios activos diarios**.
+- Se espera un máximo de **3 a 10 usuarios simultáneos** en momentos puntuales.
+- El uso del sistema es **individual, autónomo y no colaborativo**.
+
+#### Peticiones y carga del sistema
+- Cada usuario puede generar entre **1 y 3 peticiones por segundo**, relacionadas con:
+  - Actualización de ubicación.
+  - Consulta de lugares cercanos.
+  - Generación y seguimiento de rutas.
+- En escenarios normales, el sistema manejará menos de **30 peticiones por segundo** en total.
+
+#### Tiempos de respuesta esperados
+- El sistema debe responder a eventos críticos de orientación en un tiempo máximo de **1 a 2 segundos**.
+- En condiciones de conectividad limitada, el tiempo de respuesta no debe superar los **5 segundos**.
+- No se permiten retrasos prolongados, ya que estos representan un riesgo directo para la movilidad y seguridad del usuario.
+
+#### Escenario de uso
+- El sistema está diseñado para funcionar en espacios **interiores y exteriores del campus universitario**.
+- No está orientado a navegación vehicular ni a escenarios urbanos de gran escala en esta etapa.
+
+### Requisitos no funcionales
+
+#### Accesibilidad
+- La aplicación debe ser **totalmente compatible con los lectores de pantalla nativos** del sistema operativo (Android / iOS).
+- No se implementará un lector de pantalla propio.
+- La interfaz debe ser semántica, clara y correctamente estructurada para tecnologías de asistencia.
+- La interacción debe estar centrada en **voz, vibración y audio**, sin dependencia de la interfaz visual.
+
+#### Usabilidad
+- La aplicación debe ser **simple, predecible y centrada en funciones esenciales**.
+- Las funcionalidades principales deben estar disponibles por defecto, sin navegación por menús complejos.
+- La información contextual básica del entorno debe presentarse automáticamente.
+- La ampliación de información debe ser opcional y secundaria.
+
+#### Rendimiento
+- Las indicaciones de orientación deben mantenerse **actualizadas en tiempo real**.
+- La información de lugares y rutas debe ser estable y consistente para evitar desorientación.
+- El sistema debe priorizar la fluidez y continuidad de la guía sobre la precisión extrema.
+
+#### Funcionamiento offline
+- El sistema debe permitir el uso de información previamente almacenada.
+- Debe minimizar la dependencia de conexión constante a internet.
+- En modo offline, la aplicación debe seguir proporcionando:
+  - Información básica del entorno.
+  - Detección de llegada a destinos conocidos.
+  - Orientación general dentro del campus.
+
+#### Seguridad
+- Los datos de ubicación del usuario deben manejarse de forma segura.
+- No se compartirá información sensible del usuario con terceros.
+- El acceso a los datos debe limitarse estrictamente al funcionamiento del sistema.
+
+#### Confiabilidad
+- El sistema debe comportarse de manera **estable y consistente**.
+- Los mensajes de orientación no deben cambiar de forma abrupta o contradictoria.
+- Se debe evitar la notificación de lugares irrelevantes que puedan generar confusión.
+
+
 ## Modelado del dominio
 
 <img width="1082" height="1027" alt="image" src="https://github.com/user-attachments/assets/ee4219e8-ef32-44d6-8a42-dfaa4d58a695" />
