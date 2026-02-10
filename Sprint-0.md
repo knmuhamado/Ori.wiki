@@ -51,6 +51,14 @@ Accesibilidad: Principios y características que permiten que un sistema sea usa
 
 ### Requisitos Funcionales
 
+-RF-01. El sistema deberá notificar al usuario mediante una vibración cuando este llegue al destino seleccionado, con el fin de evitar que se pase del punto de llegada.
+
+-RF-02. El sistema deberá identificar y calcular los tres lugares más cercanos a la ubicación actual del usuario, para proporcionar información contextual del entorno en tiempo real.
+
+-RF-03. El sistema deberá mostrar una descripción breve (de dos o tres palabras) de los destinos disponibles, permitiendo al usuario contar con la información mínima necesaria para decidir su próxima ruta.
+
+-RF-04. El sistema deberá ofrecer la opción de ampliar la información de un lugar seleccionado; en caso de no seleccionarse dicha opción, no se generarán cambios en la interfaz, y en caso afirmativo, se mostrará una descripción corta del edificio o ubicación y su utilidad.
+
 ### Análisis de la competencia
 
 ## Sección 3. User Story Mapping y Backlog del producto
