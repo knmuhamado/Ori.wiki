@@ -12,11 +12,24 @@
 | Johan Samuel Rico Nivia | jsricon@eafit.edu.co | <img src="https://github.com/user-attachments/assets/f68e8f1a-5f82-48cb-b8d3-b9a55225175f" width="120"> | Backend/Frontend Developer |
 | Laura Restrepo Berrio |  lrestrepb1@eafit.edu.co |      | Backend Developer/Tester  |
 | Moises Arturo Vergara Garces | mavergara2@eafit.edu.co | <img width="120" height="160" alt="FOTOGRAFÍA" src="https://github.com/user-attachments/assets/6023f1fc-777b-4861-8080-b876a7358fd4" /> | Frontend Developer/Tester |
-|                          |                           |      |                           |
+| Ginna Alejandra Valencia Macuacé | gavalencim@eafit.edu.co |      | Backend Developer/Analista UX |
 
 ### Público objetivo y contexto
 
+El público objetivo del proyecto son las personas ciegas o con discapacidad visual severa que transitan por la universidad, ya sea de manera habitual o esporádica. La movilidad autónoma, en general, representa un reto para estas personas, principalmente en entornos desconocidos a los que se acude por primera vez. Aunque muchos espacios cuentan con elementos de accesibilidad como baldosas podotáctiles, y la asequibilidad creciente de aplicaciones de mapas, en la práctica, persisten dificultades como declives, pendientes, caminos estrechos, alta afluencia de personas, y otros obstáculos impredecibles que limitan la movilidad e independencia de estas personas.
+
+Adicionalmente, las actuales soluciones tecnológicas se quedan cortas a la hora de presentar detalles precisos en entornos cerrados, lo que reduce su efectividad como herramientas de orientación. Si bien, Las personas ciegas o con discapacidad visual, suelen apoyarse en su memoria espacial o referencias sensoriales no sistematizadas, estos métodos requieren de cierto proceso de aprendizaje que no garantiza la plena autonomía de las mismas dentro del campus U\universitario.
+
+Como consecuencia, surge la necesidad de desarrollar una aplicación móvil accesible que facilite la orientación y el desplazamiento autónomo de las personas ciegas dentro de la universidad, haciendo uso de estímulos auditivos y sensoriales para proporcionar información espacial clara y precisa que no solo sea una guía espacial sino también un elemento para fortalecer y acelerar el proceso de aprendizaje espacial y el uso de la memoria espacial.
+
 ### Descripción del proceso de interacción
+
+1. Inicio de la aplicación
+2. Exploración del entorno
+3. Selección de destino
+4. Generación y seguimiento de la ruta
+5. Retroalimentación de la ruta
+6. Finalización de la ruta
 
 ### Glosario de términos
 
