@@ -69,6 +69,36 @@ Accesibilidad: Principios y características que permiten que un sistema sea usa
 
 ### Análisis de la competencia
 
+1. Lazarillo
+
+Empresa: Lazarillo App SpA
+
+Costo: Gratuita, con funcionalidades avanzadas limitadas según región.
+
+Descripción: Lazarillo es una aplicación de orientación para personas ciegas o con discapacidad visual que proporciona información por voz sobre calles, comercios y puntos de interés cercanos, utilizando GPS.
+
+Diferenciador de la propuesta: La solución propuesta se enfoca específicamente en entornos cerrados y semiestructurados como el campus universitario, ofreciendo mayor precisión espacial, referencias internas y rutas optimizadas para accesibilidad, algo que Lazarillo no cubre en profundidad.
+
+2. BlindSquare
+
+Empresa: MIPsoft Oy
+
+Costo: Aplicación paga (pago único).
+
+Descripción: BlindSquare utiliza datos de OpenStreetMap y FourSquare para brindar información detallada del entorno urbano, puntos de interés y navegación asistida por voz.
+
+Diferenciador de la propuesta: A diferencia de BlindSquare, la aplicación propuesta integra referencias específicas del campus, información contextual académica y apoyo a la construcción de mapas mentales, además de contemplar obstáculos dinámicos propios del entorno universitario.
+
+3. Google Maps
+
+Empresa: Google LLC
+
+Costo: Gratuita.
+
+Descripción: Google Maps ofrece navegación GPS con indicaciones por voz y soporte básico de accesibilidad mediante lectores de pantalla.
+
+Diferenciador de la propuesta: Aunque Google Maps es una herramienta generalista, no está diseñada para personas ciegas ni para navegación detallada en espacios cerrados. La propuesta se centra en accesibilidad desde el diseño, navegación interna, retroalimentación háptica y orientación detallada basada en puntos de referencia relevantes para personas con discapacidad visual.
+
 ## Sección 3. User Story Mapping y Backlog del producto
 
 ### Story Mapping
