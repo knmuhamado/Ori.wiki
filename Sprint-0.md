@@ -91,7 +91,7 @@ Accesibilidad: Principios y características que permiten que un sistema sea usa
 
 -HU-16.Como usuario, quiero recibir indicaciones especiales al acercarme a entradas o salidas de edificios, para identificar correctamente los accesos disponibles.
 
--HU-16.Como usuario, quiero recibir información sonora sobre puntos de referencia importantes durante el recorrido, para fortalecer mi comprensión del entorno y construir un mejor mapa mental.
+-HU-17.Como usuario, quiero recibir información sonora sobre puntos de referencia importantes durante el recorrido, para fortalecer mi comprensión del entorno y construir un mejor mapa mental.
 
 ### Sprint 1 Planning
 
