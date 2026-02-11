@@ -378,4 +378,30 @@ Llegada destino:
 Link tabla Excel para mejor visualización: 
 https://eafit-my.sharepoint.com/:x:/g/personal/knmuhamado_eafit_edu_co/IQCPW7FVyQJbQql0EJZ6_akfAQjGjSVVIuLOFHs9iUVjWvA?e=mRLrsU
 
+# Acuerdos realizados con el Product Owner
+
+Teniendo en cuenta la importancia de establecer acuerdos formales con el Product Owner para la correcta realización del proyecto, todos los integrantes del equipo firmaron el documento de Autorización para el uso de imagen y uso de datos personales, el cual permite el uso responsable de la información, registros audiovisuales y datos recolectados durante el desarrollo de la investigación y el diseño de la aplicación.
+
+Los documentos firmados se encuentran organizados y disponibles para su consulta en la siguiente carpeta de Google Drive:
+https://drive.google.com/drive/folders/1-c4y1GUtZvALs1xmz1GVlvghAqbci_k5?usp=sharing
+
+# Evidencias de las ceremonias y actividades del proceso
+
+Como parte del proceso de definición de requisitos y construcción de las historias de usuario, se desarrollaron varias reuniones y actividades que fueron debidamente documentadas:
+
+## -3 de febrero:
+
+Se realizó una primera coordinación organizativa con Juan, Product Owner del proyecto, en la cual se definieron posibles horarios de encuentro (como los días miércoles) y se recibió una contextualización inicial del proyecto, junto con los integrantes del equipo de pensamiento sistémico. En esta reunión se presentó la idea general del proyecto, sus objetivos y el enfoque social y tecnológico que se buscaba desarrollar.
+
+## - 4 de febrero:
+
+Se llevó a cabo una sesión de trabajo con todos los integrantes del equipo para adaptar las historias de usuario construidas en clase, identificar aspectos a validar con el usuario y estructurar las preguntas clave para la entrevista. Durante esta sesión también se realizó la distribución de tareas del Sprint 0, asignando a cada integrante la responsabilidad de construir historias de usuario, requisitos funcionales y el story mapping, con el objetivo de garantizar una participación equitativa del equipo y evitar la centralización del trabajo en una sola persona.
+
+## -6 de febrero:
+
+Se realizó el encuentro directo con el usuario, en el cual se llevó a cabo el proceso de levantamiento de información mediante toma de notas, grabación de videos y registro de audios. Debido a la cantidad de audios, estos no fueron incluidos en la carpeta; sin embargo, la información relevante fue organizada en un documento estructurado que recopila los comentarios más importantes del usuario, sus respuestas a las preguntas del equipo y sus principales sugerencias para el diseño de la aplicación. 
+
+Las evidencias correspondientes a estas actividades se encuentran disponibles en la siguiente carpeta:
+https://drive.google.com/drive/folders/1Fo4IS1w_QvT6oor_RHIQ0SdQdbNACJEU?usp=sharing
+
 
