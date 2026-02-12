@@ -137,6 +137,10 @@ Diferenciador de la propuesta: Aunque Google Maps es una herramienta generalista
 
 ### Story Mapping
 
+Link en Miro: 
+
+https://miro.com/welcomeonboard/RWFZOExERUxHbm1jVCsxQ0V2YXJ1RUJ0emlPeUVteElkUGVMQnlVdnZ1Z2Z1ZG5zQVZHaTVlZXFRTWJVNHFUbjBKRFZ0RzVPQnBtUTBtR29pdU9iaWoxcVAvSmZIYTdpdEUwckdtWWxpVHFjY01oVnVFSnpFWEtHUGhFaXJQRkp0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=730438131401
+
 ### Backlog
 
 -HU-01.Como usuario, quiero recibir una vibración en el celular cuando llegue al final de mi destino, para no pasarme del lugar al que me dirijo. 
@@ -206,8 +210,6 @@ HU-02 -Lugares cercanos en tiempo real
 
 HU-03 -Información principal de los lugares 
 
-HU-05 -Indicaciones por voz 
-
 HU-07 -Seleccionar destino 
 
 HU-09 -Rutas en la universidad 
@@ -215,8 +217,6 @@ HU-09 -Rutas en la universidad
 HU-11 -Integración con lector de pantalla 
 
 HU-19- Mapa oficial del campus 
-
-HU-20 -Estructura interna de bloques 
 
 HU-24 -Permisos de cámara  
 
