@@ -177,17 +177,19 @@ Diferenciador de la propuesta: Aunque Google Maps es una herramienta generalista
 
 -HU-19. Como usuario, quiero que la aplicación se conecte con el mapa oficial de la universidad, para ubicar correctamente los bloques y las rutas principales dentro del campus.
 
--HU-20. Como usuario, quiero poder visualizar la estructura interna de los bloques (pisos y niveles), para comprender la organización vertical de los edificios.
+-HU-20. Como usuario, quiero que la aplicación permita integrar mapas de otras universidades y espacios educativos mediante OpenStreetMap, para que el sistema pueda funcionar en diferentes instituciones y no solo en EAFIT.
 
--HU-21. Como usuario, quiero que la aplicación use la cámara para identificar pisos y niveles del edificio, para orientarme correctamente en espacios interiores.
+-HU-21. Como usuario, quiero que la aplicación funcione correctamente en un conjunto definido de dispositivos compatibles, para garantizar estabilidad, precisión y funcionamiento seguro.
 
--HU-22. Como usuario, quiero que la aplicación use la cámara para identificar salones y puertas, para encontrar espacios específicos dentro de los bloques.
+-HU-22. Como usuario, quiero que la aplicación valide la compatibilidad del dispositivo, para garantizar que las funciones críticas funcionen correctamente según los sensores y capacidades del celular.
 
 -HU-23. Como usuario, quiero que la aplicación detecte personas en el entorno mediante la cámara, para desplazarme de forma más segura.
 
 -HU-24. Como usuario, quiero que la aplicación solicite permiso para usar la cámara del celular,para poder utilizar las funciones de identificación de espacios, personas y entornos.
 
 -HU-25. Como usuario, quiero que la aplicación solicite permiso para usar el audio del celular, para poder recibir indicaciones por voz y alertas sonoras durante la navegación.
+
+-HU-26. Como usuario, quiero que el sistema valide los sensores disponibles del dispositivo, para adaptar las funcionalidades según las capacidades reales del celular.
 
 
 ### Sprint 1 Planning
@@ -377,6 +379,14 @@ Llegada destino:
 
 Link tabla Excel para mejor visualización: 
 https://eafit-my.sharepoint.com/:x:/g/personal/knmuhamado_eafit_edu_co/IQCPW7FVyQJbQql0EJZ6_akfAQjGjSVVIuLOFHs9iUVjWvA?e=mRLrsU
+
+
+<img width="452" height="492" alt="Prueba de prototipo" src="https://github.com/user-attachments/assets/46551b5d-ea0c-490b-b385-1554f3c7562e" />
+
+
+<img width="451" height="530" alt="Segunda parte prueba de prototipo" src="https://github.com/user-attachments/assets/ecfddd7b-44c5-4ddf-9b7b-f466d23a1e3e" />
+
+<img width="456" height="91" alt="Tercera parte" src="https://github.com/user-attachments/assets/bf140cf0-e460-402e-a0fb-34d114d6a1f2" />
 
 # Acuerdos realizados con el Product Owner
 
