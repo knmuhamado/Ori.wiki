@@ -386,7 +386,8 @@ https://eafit-my.sharepoint.com/:x:/g/personal/knmuhamado_eafit_edu_co/IQCPW7FVy
 
 <img width="451" height="530" alt="Segunda parte prueba de prototipo" src="https://github.com/user-attachments/assets/ecfddd7b-44c5-4ddf-9b7b-f466d23a1e3e" />
 
-<img width="456" height="91" alt="Tercera parte" src="https://github.com/user-attachments/assets/bf140cf0-e460-402e-a0fb-34d114d6a1f2" />
+<img width="727" height="531" alt="Tercera parte" src="https://github.com/user-attachments/assets/87bb4b61-05d1-435b-8e5c-6e0aefd468cc" />
+
 
 # Acuerdos realizados con el Product Owner
 
