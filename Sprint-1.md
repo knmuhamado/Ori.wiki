@@ -20,3 +20,23 @@
 
 ### Propuesta de Valor
 
+# Diseño de casos de Pruebas Funcionales
+
+### Casos de pruebas 
+
+### Ejecución de Pruebas y Reporte de Errores
+
+### Conexión HU-CP-Errores
+
+# Calidad del Software
+
+### Estándares de nombramiento
+
+### Análisis estático de código 
+
+# Desarrollo de código
+
+### Cumplimiento funcional 
+
+### Gestión Técnica del Desarrollo
+
