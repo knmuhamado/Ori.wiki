@@ -38,7 +38,7 @@ En una etapa inicial, el enfoque principal está en estudiantes universitarios c
 
 ### Propuesta de Valor
 
-# Diseño de casos de Pruebas Funcionales
+### Diseño de casos de Pruebas Funcionales
 
 Se diseñaron casos de prueba funcionales basados en las historias de usuario del Sprint 1.
 
@@ -170,6 +170,20 @@ Se usará Git Flow:
 Esta estrategia permite organizar mejor el trabajo del equipo durante el desarrollo del proyecto. Las nuevas funcionalidades pueden desarrollarse sin afectar la rama principal, mientras que las correcciones urgentes pueden gestionarse de forma controlada mediante ramas `hotfix/*`. Además, las ramas de `release/*` ayudan a validar versiones antes de publicarlas.
 
 Git Flow fue seleccionado porque ofrece una estructura clara para proyectos académicos o colaborativos donde varias personas trabajan en paralelo y se necesita separar desarrollo, estabilización y mantenimiento.
+
+### Herramientas de análisis de seguridad
+
+Se implementaron herramientas para identificar vulnerabilidades y mejorar la seguridad del software.
+
+### Herramientas utilizadas
+
+- dart analyze: detección de problemas en el código
+- flutter_lints: buenas prácticas y prevención de errores
+- Dependabot (GitHub): monitoreo de vulnerabilidades en dependencias
+
+### Justificación
+
+Estas herramientas permiten detectar errores tempranos, prevenir vulnerabilidades y asegurar la calidad del código desde etapas iniciales del desarrollo.
 
 ### Referencias
 - Effective Dart: Style Guide: https://dart.dev/effective-dart/style
