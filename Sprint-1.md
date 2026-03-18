@@ -40,11 +40,87 @@ En una etapa inicial, el enfoque principal está en estudiantes universitarios c
 
 # Diseño de casos de Pruebas Funcionales
 
+Se diseñaron casos de prueba funcionales basados en las historias de usuario del Sprint 1.
+
+Cada caso de prueba está asociado a criterios de aceptación definidos previamente, utilizando el formato:
+
+Dado que [contexto inicial]
+Cuando [acción del usuario]
+Entonces [resultado esperado]
+
+Esto permite validar que el sistema cumple con los requerimientos definidos y asegurar la calidad del MVP desde etapas tempranas.
+
 ### Casos de pruebas 
+
+### CP-01-01
+Dado que el usuario navega con lector de pantalla
+Cuando se desplaza por la interfaz
+Entonces debe poder identificar cada botón sin dificultad
+
+### CP-02-01
+Dado que el usuario abre la app por primera vez
+Cuando el sistema solicita permisos
+Entonces debe solicitar GPS, micrófono y audio
+
+### CP-02-02
+Dado que el usuario rechaza un permiso
+Cuando intenta usar una funcionalidad dependiente
+Entonces el sistema debe mostrar un mensaje accesible
+
+### CP-03-01
+Dado que el GPS está activo
+Cuando el usuario inicia la app
+Entonces la ubicación debe actualizarse en tiempo real
+
+### CP-04-01
+Dado que el usuario usa la lista
+Cuando selecciona un destino
+Entonces el sistema debe confirmarlo por voz
+
+### CP-05-01
+Dado un origen y destino definidos
+Cuando se solicita la ruta
+Entonces el sistema debe generar una ruta accesible
+
+### CP-06-01
+Dado que la ruta está activa
+Cuando el usuario avanza
+Entonces debe recibir instrucciones por voz
+
+### CP-06-02
+Dado un cambio de dirección
+Cuando el usuario llega a un punto clave
+Entonces debe recibir indicaciones claras
+
+### CP-07-01
+Dado que el usuario llega al destino
+Cuando se encuentra dentro del rango
+Entonces el dispositivo debe vibrar
+
+### CP-08-01
+Dado que TalkBack está activo
+Cuando el usuario navega la app
+Entonces todos los elementos deben ser accesibles
+
+### CP-08-02
+Dado un botón interactivo
+Cuando el usuario lo selecciona
+Entonces debe ser leído correctamente
+
+### CP-09-01
+Dado que la app inicia
+Cuando se carga el sistema
+Entonces el mapa del campus debe estar disponible
 
 ### Ejecución de Pruebas y Reporte de Errores
 
 ### Conexión HU-CP-Errores
+
+Cada historia de usuario tiene asociados casos de prueba diseñados a partir de sus criterios de aceptación.
+
+Durante la ejecución de pruebas, los casos fallidos generan errores (bugs), los cuales se registran y se relacionan directamente con la historia de usuario correspondiente.
+
+Esto asegura trazabilidad entre requerimientos, validación y corrección de errores.
 
 # Calidad del Software
 
