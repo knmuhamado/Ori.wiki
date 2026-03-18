@@ -40,87 +40,133 @@ En una etapa inicial, el enfoque principal está en estudiantes universitarios c
 
 ### Diseño de casos de Pruebas Funcionales
 
-Se diseñaron casos de prueba funcionales basados en las historias de usuario del Sprint 1.
+Se diseñaron casos de prueba funcionales a partir de las historias de usuario del Sprint 1.
 
-Cada caso de prueba está asociado a criterios de aceptación definidos previamente, utilizando el formato:
+Cada caso de prueba se basa en criterios de aceptación y utiliza el formato:
 
-Dado que [contexto inicial]
-Cuando [acción del usuario]
+Dado que [condición inicial]  
+Cuando [acción]  
 Entonces [resultado esperado]
 
-Esto permite validar que el sistema cumple con los requerimientos definidos y asegurar la calidad del MVP desde etapas tempranas.
+Esto permite validar el cumplimiento funcional del sistema.
 
 ### Casos de pruebas 
 
 ### CP-01-01
 Dado que el usuario navega con lector de pantalla
+
 Cuando se desplaza por la interfaz
+
 Entonces debe poder identificar cada botón sin dificultad
+
 
 ### CP-02-01
 Dado que el usuario abre la app por primera vez
+
 Cuando el sistema solicita permisos
+
 Entonces debe solicitar GPS, micrófono y audio
 
 ### CP-02-02
 Dado que el usuario rechaza un permiso
+
 Cuando intenta usar una funcionalidad dependiente
+
 Entonces el sistema debe mostrar un mensaje accesible
 
 ### CP-03-01
 Dado que el GPS está activo
+
 Cuando el usuario inicia la app
+
 Entonces la ubicación debe actualizarse en tiempo real
 
 ### CP-04-01
 Dado que el usuario usa la lista
+
 Cuando selecciona un destino
+
 Entonces el sistema debe confirmarlo por voz
 
 ### CP-05-01
 Dado un origen y destino definidos
+
 Cuando se solicita la ruta
+
 Entonces el sistema debe generar una ruta accesible
 
 ### CP-06-01
 Dado que la ruta está activa
+
 Cuando el usuario avanza
+
 Entonces debe recibir instrucciones por voz
 
 ### CP-06-02
 Dado un cambio de dirección
+
 Cuando el usuario llega a un punto clave
+
 Entonces debe recibir indicaciones claras
 
 ### CP-07-01
 Dado que el usuario llega al destino
+
 Cuando se encuentra dentro del rango
+
 Entonces el dispositivo debe vibrar
 
 ### CP-08-01
 Dado que TalkBack está activo
+
 Cuando el usuario navega la app
+
 Entonces todos los elementos deben ser accesibles
 
 ### CP-08-02
 Dado un botón interactivo
+
 Cuando el usuario lo selecciona
+
 Entonces debe ser leído correctamente
 
 ### CP-09-01
 Dado que la app inicia
+
 Cuando se carga el sistema
+
 Entonces el mapa del campus debe estar disponible
 
 ### Ejecución de Pruebas y Reporte de Errores
 
+**Ejecución de pruebas**
+
+Se ejecutaron los casos de prueba definidos para validar el funcionamiento del sistema.
+
+## Ejecución de pruebas
+
+| Caso de Prueba | HU | Resultado | Evidencia | Bug |
+|---------------|----|----------|----------|-----|
+| CP-01-01 | HU-01 | ✅ | Captura | - |
+| CP-02-01 | HU-02 | ✅ | Captura | - |
+| CP-02-02 | HU-02 | ❌ | Video | BUG-01 |
+| CP-03-01 | HU-03 | ✅ | Captura | - |
+| CP-04-01 | HU-04 | ❌ | Audio | BUG-02 |
+| CP-05-01 | HU-05 | ✅ | Captura | - |
+| CP-06-01 | HU-06 | ✅ | Video | - |
+| CP-06-02 | HU-06 | ✅ | Video | - |
+| CP-07-01 | HU-07 | ✅ | Video | - |
+| CP-08-01 | HU-08 | ✅ | Captura | - |
+| CP-08-02 | HU-08 | ✅ | Captura | - |
+| CP-09-01 | HU-09 | ✅ | Captura | - |
+
 ### Conexión HU-CP-Errores
 
-Cada historia de usuario tiene asociados casos de prueba diseñados a partir de sus criterios de aceptación.
-
-Durante la ejecución de pruebas, los casos fallidos generan errores (bugs), los cuales se registran y se relacionan directamente con la historia de usuario correspondiente.
-
-Esto asegura trazabilidad entre requerimientos, validación y corrección de errores.
+| HU | Caso de Prueba | Resultado | Bug |
+|----|--------------|----------|-----|
+| HU-02 | CP-02-02 | ❌ | BUG-01 |
+| HU-04 | CP-04-01 | ❌ | BUG-02 |
+| HU-07 | CP-07-01 | ✅ | - |
 
 # Calidad del Software
 
@@ -171,19 +217,23 @@ Esta estrategia permite organizar mejor el trabajo del equipo durante el desarro
 
 Git Flow fue seleccionado porque ofrece una estructura clara para proyectos académicos o colaborativos donde varias personas trabajan en paralelo y se necesita separar desarrollo, estabilización y mantenimiento.
 
-### Herramientas de análisis de seguridad
+## Herramientas de análisis de seguridad y vulnerabilidades
 
-Se implementaron herramientas para identificar vulnerabilidades y mejorar la seguridad del software.
+Se implementaron herramientas orientadas a identificar posibles vulnerabilidades y mejorar la seguridad del software desde etapas tempranas del desarrollo.
 
 ### Herramientas utilizadas
 
-- dart analyze: detección de problemas en el código
-- flutter_lints: buenas prácticas y prevención de errores
-- Dependabot (GitHub): monitoreo de vulnerabilidades en dependencias
+- dart analyze: permite detectar errores potenciales en el código, malas prácticas y problemas que pueden afectar la estabilidad del sistema.
+- flutter_lints: conjunto de reglas que promueven buenas prácticas de desarrollo, reduciendo riesgos asociados a código inseguro o mal estructurado.
+- Dependabot (GitHub): herramienta que monitorea las dependencias del proyecto e identifica vulnerabilidades conocidas, sugiriendo actualizaciones seguras.
 
 ### Justificación
 
-Estas herramientas permiten detectar errores tempranos, prevenir vulnerabilidades y asegurar la calidad del código desde etapas iniciales del desarrollo.
+El uso de estas herramientas permite prevenir fallos antes de la ejecución del sistema, mejorar la calidad del código y reducir riesgos de seguridad asociados a dependencias externas.
+
+En particular, Dependabot aporta un enfoque directo en seguridad al alertar sobre vulnerabilidades conocidas en librerías utilizadas, lo cual es fundamental en aplicaciones modernas.
+
+Estas prácticas contribuyen a mantener un software seguro, confiable y alineado con estándares de calidad desde las primeras fases del desarrollo.
 
 ### Referencias
 - Effective Dart: Style Guide: https://dart.dev/effective-dart/style
