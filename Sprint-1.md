@@ -44,97 +44,73 @@ Se diseñaron casos de prueba funcionales a partir de las historias de usuario d
 
 Cada caso de prueba se basa en criterios de aceptación y utiliza el formato:
 
-Dado que [condición inicial]  
-Cuando [acción]  
-Entonces [resultado esperado]
+Dado que `condición inicial`  
+Cuando `acción`  
+Entonces `resultado esperado`
 
 Esto permite validar el cumplimiento funcional del sistema.
 
 ### Casos de pruebas 
 
 ### CP-01-01
-Dado que el usuario navega con lector de pantalla
-
-Cuando se desplaza por la interfaz
-
+Dado que el usuario navega con lector de pantalla  
+Cuando se desplaza por la interfaz  
 Entonces debe poder identificar cada botón sin dificultad
 
 
 ### CP-02-01
-Dado que el usuario abre la app por primera vez
-
-Cuando el sistema solicita permisos
-
+Dado que el usuario abre la app por primera vez  
+Cuando el sistema solicita permisos  
 Entonces debe solicitar GPS, micrófono y audio
 
 ### CP-02-02
-Dado que el usuario rechaza un permiso
-
-Cuando intenta usar una funcionalidad dependiente
-
+Dado que el usuario rechaza un permiso  
+Cuando intenta usar una funcionalidad dependiente  
 Entonces el sistema debe mostrar un mensaje accesible
 
 ### CP-03-01
-Dado que el GPS está activo
-
-Cuando el usuario inicia la app
-
+Dado que el GPS está activo  
+Cuando el usuario inicia la app  
 Entonces la ubicación debe actualizarse en tiempo real
 
 ### CP-04-01
-Dado que el usuario usa la lista
-
-Cuando selecciona un destino
-
+Dado que el usuario usa la lista  
+Cuando selecciona un destino  
 Entonces el sistema debe confirmarlo por voz
 
 ### CP-05-01
-Dado un origen y destino definidos
-
-Cuando se solicita la ruta
-
+Dado un origen y destino definidos  
+Cuando se solicita la ruta  
 Entonces el sistema debe generar una ruta accesible
 
 ### CP-06-01
-Dado que la ruta está activa
-
-Cuando el usuario avanza
-
+Dado que la ruta está activa  
+Cuando el usuario avanza  
 Entonces debe recibir instrucciones por voz
 
 ### CP-06-02
-Dado un cambio de dirección
-
-Cuando el usuario llega a un punto clave
-
+Dado un cambio de dirección  
+Cuando el usuario llega a un punto clave  
 Entonces debe recibir indicaciones claras
 
 ### CP-07-01
-Dado que el usuario llega al destino
-
-Cuando se encuentra dentro del rango
-
+Dado que el usuario llega al destino  
+Cuando se encuentra dentro del rango  
 Entonces el dispositivo debe vibrar
 
 ### CP-08-01
-Dado que TalkBack está activo
-
-Cuando el usuario navega la app
-
+Dado que TalkBack está activo  
+Cuando el usuario navega la app  
 Entonces todos los elementos deben ser accesibles
 
 ### CP-08-02
-Dado un botón interactivo
-
-Cuando el usuario lo selecciona
-
+Dado un botón interactivo  
+Cuando el usuario lo selecciona  
 Entonces debe ser leído correctamente
 
 ### CP-09-01
-Dado que la app inicia
-
-Cuando se carga el sistema
-
+Dado que la app inicia  
+Cuando se carga el sistema  
 Entonces el mapa del campus debe estar disponible
 
 ### Ejecución de Pruebas y Reporte de Errores
@@ -143,30 +119,34 @@ Entonces el mapa del campus debe estar disponible
 
 Se ejecutaron los casos de prueba definidos para validar el funcionamiento del sistema.
 
-## Ejecución de pruebas
+| Caso de Prueba | HU    | Resultado | Evidencia | Bug    |
+|----------------|-------|----------|----------|--------|
+| CP-01-01       | HU-01 | ✅       | Captura  | -      |
+| CP-02-01       | HU-02 | ✅       | Captura  | -      |
+| CP-02-02       | HU-02 | ❌       | Video    | BUG-01 |
+| CP-03-01       | HU-03 | ✅       | Captura  | -      |
+| CP-04-01       | HU-04 | ❌       | Audio    | BUG-02 |
+| CP-05-01       | HU-05 | ✅       | Captura  | -      |
+| CP-06-01       | HU-06 | ✅       | Video    | -      |
+| CP-06-02       | HU-06 | ✅       | Video    | -      |
+| CP-07-01       | HU-07 | ✅       | Video    | -      |
+| CP-08-01       | HU-08 | ✅       | Captura  | -      |
+| CP-08-02       | HU-08 | ✅       | Captura  | -      |
+| CP-09-01       | HU-09 | ✅       | Captura  | -      |
 
-| Caso de Prueba | HU | Resultado | Evidencia | Bug |
-|---------------|----|----------|----------|-----|
-| CP-01-01 | HU-01 | ✅ | Captura | - |
-| CP-02-01 | HU-02 | ✅ | Captura | - |
-| CP-02-02 | HU-02 | ❌ | Video | BUG-01 |
-| CP-03-01 | HU-03 | ✅ | Captura | - |
-| CP-04-01 | HU-04 | ❌ | Audio | BUG-02 |
-| CP-05-01 | HU-05 | ✅ | Captura | - |
-| CP-06-01 | HU-06 | ✅ | Video | - |
-| CP-06-02 | HU-06 | ✅ | Video | - |
-| CP-07-01 | HU-07 | ✅ | Video | - |
-| CP-08-01 | HU-08 | ✅ | Captura | - |
-| CP-08-02 | HU-08 | ✅ | Captura | - |
-| CP-09-01 | HU-09 | ✅ | Captura | - |
+**Registro de Errores**
+
+| ID     | Descripción | HU Asociada | Estado |
+|--------|------------|------------|--------|
+| BUG-01 | El sistema no muestra mensaje accesible cuando se rechaza un permiso | HU-02 | Pendiente |
+| BUG-02 | La confirmación por voz del destino no se reproduce correctamente | HU-04 | Pendiente |
 
 ### Conexión HU-CP-Errores
 
-| HU | Caso de Prueba | Resultado | Bug |
-|----|--------------|----------|-----|
-| HU-02 | CP-02-02 | ❌ | BUG-01 |
-| HU-04 | CP-04-01 | ❌ | BUG-02 |
-| HU-07 | CP-07-01 | ✅ | - |
+| HU    | Caso de Prueba | Resultado | Bug    |
+|-------|---------------|----------|--------|
+| HU-02 | CP-02-02      | ❌       | BUG-01 |
+| HU-04 | CP-04-01      | ❌       | BUG-02 |
 
 # Calidad del Software
 
@@ -223,9 +203,9 @@ Se implementaron herramientas orientadas a identificar posibles vulnerabilidades
 
 ### Herramientas utilizadas
 
-- dart analyze: permite detectar errores potenciales en el código, malas prácticas y problemas que pueden afectar la estabilidad del sistema.
-- flutter_lints: conjunto de reglas que promueven buenas prácticas de desarrollo, reduciendo riesgos asociados a código inseguro o mal estructurado.
-- Dependabot (GitHub): herramienta que monitorea las dependencias del proyecto e identifica vulnerabilidades conocidas, sugiriendo actualizaciones seguras.
+- `dart analyze`: permite detectar errores potenciales en el código, malas prácticas y problemas que pueden afectar la estabilidad del sistema.
+- `flutter_lints`: conjunto de reglas que promueven buenas prácticas de desarrollo, reduciendo riesgos asociados a código inseguro o mal estructurado.
+- `Dependabot (GitHub)`: herramienta que monitorea las dependencias del proyecto e identifica vulnerabilidades conocidas, sugiriendo actualizaciones seguras.
 
 ### Justificación
 
