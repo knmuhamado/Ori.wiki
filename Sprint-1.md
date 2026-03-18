@@ -28,6 +28,10 @@ Convertirse en una plataforma líder en navegación accesible, expandiendo su al
 
 ### Clientes Objetivo
 
+El cliente ideal es una persona con discapacidad visual, de cualquier edad, que cuenta con un dispositivo móvil y necesita desplazarse con autonomía y seguridad dentro de espacios específicos, como universidades, campus o zonas públicas delimitadas. Este usuario valora herramientas intuitivas, accesibles y efectivas para la navegación asistida, que ofrezcan indicaciones claras, interfaz accesible, guía por voz e identificación de espacios relevantes.
+
+En una etapa inicial, el enfoque principal está en estudiantes universitarios con discapacidad visual, aunque también puede incluir docentes, personal administrativo y visitantes con esta condición. Este segmento se caracteriza por buscar independencia en su movilidad diaria y reducir la dependencia de terceros. Además, universidades, organizaciones de discapacidad y entidades que promueven la inclusión pueden actuar como aliados estratégicos y potenciales usuarios institucionales de la solución.
+
 ## Sección 3. Producto o Servicio 
 
 ### Descripción del Producto/Servicio 
