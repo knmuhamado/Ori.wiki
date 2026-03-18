@@ -14,15 +14,11 @@ Ori toma en consideración los problemas más frecuentes de movilidad de las per
 
 **Misión:**
 
-Desarrollar soluciones tecnológicas accesibles que permitan a las personas con discapacidad visual desplazarse de manera autónoma, segura y confiable dentro de entornos específicos, comenzando por el campus universitario.
-
-La aplicación busca promover la inclusión, la independencia y la igualdad de oportunidades mediante el uso de herramientas digitales centradas en la accesibilidad.
+Desarrollar soluciones tecnológicas accesibles que permitan a las personas con discapacidad visual desplazarse de manera autónoma, segura y confiable dentro de entornos específicos, comenzando por el campus universitario. La aplicación busca promover la inclusión, la independencia y la igualdad de oportunidades mediante el uso de herramientas digitales centradas en la accesibilidad.
 
 **Visión:**
 
-Convertirse en una plataforma líder en navegación accesible, expandiendo su alcance a múltiples universidades, espacios públicos y ciudades, e incorporando tecnologías avanzadas como la detección de obstáculos y el reconocimiento de texto.
-
-A largo plazo, se proyecta como una solución integral que contribuya significativamente a la movilidad y la calidad de vida de las personas con discapacidad visual a nivel nacional e internacional.
+Convertirse en una plataforma líder en navegación accesible, expandiendo su alcance a múltiples universidades, espacios públicos y ciudades, e incorporando tecnologías avanzadas como la detección de obstáculos y el reconocimiento de texto. A largo plazo, se proyecta como una solución integral que contribuya significativamente a la movilidad y la calidad de vida de las personas con discapacidad visual a nivel nacional e internacional.
 
 ## Sección 2. Análisis de mercado
 
