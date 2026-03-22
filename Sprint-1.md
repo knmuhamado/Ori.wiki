@@ -38,7 +38,7 @@ En una etapa inicial, el enfoque principal está en estudiantes universitarios c
 
 ### Propuesta de Valor
 
-### Diseño de casos de Pruebas Funcionales
+# Diseño de casos de Pruebas Funcionales
 
 Se diseñaron casos de prueba funcionales a partir de las historias de usuario del Sprint 1.
 
