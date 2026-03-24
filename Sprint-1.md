@@ -248,5 +248,27 @@ Estas prácticas contribuyen a mantener un software seguro, confiable y alineado
 
 ### Cumplimiento funcional 
 
-### Gestión Técnica del Desarrollo
+### Gestión técnica del desarrollo
+
+La gestión técnica del desarrollo del proyecto se basa en el uso de herramientas de control de versiones, buenas prácticas de desarrollo y una estrategia de branching que permite el trabajo colaborativo del equipo.
+
+Para la gestión del código fuente se utiliza Git junto con la estrategia GitFlow, la cual permite organizar el desarrollo en diferentes ramas según el tipo de trabajo que se esté realizando. La estructura de ramas utilizada es la siguiente:
+
+main: contiene las versiones estables del producto.
+develop: contiene la integración de todas las funcionalidades en desarrollo.
+feature/*: se utilizan para el desarrollo de nuevas funcionalidades.
+release/*: se utilizan para la preparación de nuevas versiones antes de pasar a producción.
+hotfix/*: se utilizan para corregir errores críticos en producción.
+
+Esta estrategia permite que varias personas trabajen en paralelo sin afectar la estabilidad del proyecto, facilita el control de versiones y mejora la organización del desarrollo.
+
+El flujo de trabajo utilizado es el siguiente:
+
+Las nuevas funcionalidades se crean desde la rama develop mediante una rama feature.
+Cuando la funcionalidad está terminada, se hace merge a develop.
+Cuando se va a preparar una versión, se crea una rama release.
+Si aparece un error en producción, se crea una rama hotfix desde main.
+Finalmente, las versiones estables se almacenan en main.
+
+Además, el repositorio contiene todo el código fuente del MVP desarrollado en el Sprint 1, lo que permite llevar control de cambios, trabajo colaborativo y respaldo del proyecto.
 
