@@ -20,11 +20,34 @@ Desarrollar soluciones tecnológicas accesibles que permitan a las personas con 
 
 Convertirse en una plataforma líder en navegación accesible, expandiendo su alcance a múltiples universidades, espacios públicos y ciudades, e incorporando tecnologías avanzadas como la detección de obstáculos y el reconocimiento de texto. A largo plazo, se proyecta como una solución integral que contribuya significativamente a la movilidad y la calidad de vida de las personas con discapacidad visual a nivel nacional e internacional.
 
-## Sección 2. Análisis de mercado
+## Sección 2. Análisis del mercado
+### Investigación de mercado
 
-### Investigación del mercado
+El mercado de tecnologías asistivas para personas con discapacidad visual ha presentado un crecimiento constante en los últimos años debido al aumento de la población con discapacidad visual, el envejecimiento de la población y el avance de la tecnología móvil. Actualmente, existen múltiples aplicaciones orientadas a la accesibilidad, navegación y asistencia mediante voz, inteligencia artificial y sensores, lo que demuestra que existe una necesidad real y creciente en este sector.
+
+A nivel global, el mercado de tecnologías asistivas alcanza valores multimillonarios y se espera que continúe creciendo durante la próxima década debido a la demanda de soluciones que permitan mejorar la calidad de vida y la independencia de las personas con discapacidad.
+
+En el contexto específico de la movilidad, las personas con discapacidad visual enfrentan dificultades para desplazarse de manera autónoma en espacios grandes como universidades, centros comerciales o espacios públicos. Aunque existen aplicaciones como GPS tradicionales, estas no están diseñadas específicamente para personas con discapacidad visual, lo que genera una oportunidad para desarrollar soluciones especializadas en accesibilidad.
+
+Además, existe una tendencia global hacia la inclusión y la accesibilidad en entornos educativos y urbanos, lo que favorece la implementación de soluciones tecnológicas que permitan la movilidad autónoma. Esto convierte a las aplicaciones de navegación accesible en una oportunidad de innovación con impacto social y potencial de crecimiento.
 
 ### Segmentación del mercado
+
+La segmentación del mercado para la aplicación se puede dividir en los siguientes grupos:
+
+Segmentación demográfica:
+Personas con discapacidad visual total o baja visión, principalmente entre los 18 y 65 años, que cuenten con acceso a un teléfono inteligente y que necesiten desplazarse de manera autónoma dentro de espacios específicos.
+
+Segmentación geográfica:
+Inicialmente, el proyecto se enfoca en entornos universitarios, pero tiene potencial de expansión a otras universidades, instituciones educativas, espacios públicos, centros comerciales y zonas urbanas en ciudades principales.
+
+Segmentación psicográfica:
+Usuarios que valoran la independencia, la seguridad y la autonomía en su vida diaria, y que buscan soluciones tecnológicas accesibles, fáciles de usar y confiables para su movilidad.
+
+Segmentación conductual:
+Usuarios que necesitan guía paso a paso, instrucciones por voz, identificación de puntos importantes y rutas accesibles sin depender de acompañantes o asistencia humana.
+
+Esta segmentación permite enfocar el desarrollo del producto en un grupo específico de usuarios con necesidades claras, lo que aumenta la probabilidad de adopción de la aplicación.
 
 ### Clientes Objetivo
 
