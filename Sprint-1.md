@@ -85,8 +85,6 @@ La aplicación ofrece como beneficio medible:
 - Mayor seguridad en rutas conocidas.
 - Experiencia de uso diseñada exclusivamente para accesibilidad.
 
-** Diferenciador defendible **
-
 El diferenciador principal es la especialización en entornos específicos (como universidades) y el diseño centrado desde el inicio en accesibilidad, no como función añadida.
 
 ## Diseño de casos de Pruebas Funcionales
