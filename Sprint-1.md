@@ -59,7 +59,35 @@ En una etapa inicial, el enfoque principal está en estudiantes universitarios c
 
 ### Descripción del Producto/Servicio 
 
+La solución consiste en una aplicación móvil de navegación accesible diseñada específicamente para personas con discapacidad visual. Su propósito es permitir que los usuarios se desplacen de manera autónoma, segura y guiada dentro de espacios delimitados, comenzando por el campus universitario.
+La aplicación utiliza tecnología GPS y rutas previamente estructuradas para ofrecer indicaciones paso a paso mediante guía por voz, permitiendo al usuario conocer su ubicación, recibir instrucciones de dirección y ubicar puntos de interés dentro del campus.
+
+Funcionalidades esenciales del MVP:
+
+- Navegación GPS dentro del campus universitario.
+- Guía por voz paso a paso.
+- Identificación de puntos clave (edificios, oficinas, entradas).
+- Interfaz accesible.
+
 ### Propuesta de Valor
+
+La propuesta de valor principal es ofrecer movilidad autónoma, segura y adaptada específicamente a personas con discapacidad visual dentro de espacios universitarios, reduciendo la dependencia de acompañantes o terceros.
+Actualmente, muchas personas con discapacidad visual dependen de:
+
+- Acompañantes.
+- Aplicaciones generales de mapas no optimizadas.
+- Orientación previa memorizada.
+
+La aplicación ofrece como beneficio medible:
+
+- Reducción del tiempo de desplazamiento.
+- Disminución de la dependencia externa.
+- Mayor seguridad en rutas conocidas.
+- Experiencia de uso diseñada exclusivamente para accesibilidad.
+
+** Diferenciador defendible **
+
+El diferenciador principal es la especialización en entornos específicos (como universidades) y el diseño centrado desde el inicio en accesibilidad, no como función añadida.
 
 ## Diseño de casos de Pruebas Funcionales
 
