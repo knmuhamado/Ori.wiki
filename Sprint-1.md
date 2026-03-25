@@ -169,7 +169,6 @@ Cuando el usuario lo selecciona
 Entonces debe ser leído correctamente
 
 
-
 ### CP-09-01
 Dado que la app inicia  
 Cuando se carga el sistema  
@@ -177,6 +176,11 @@ Entonces los datos de navegación deben estar disponibles para generar rutas
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/cc72e652-f917-4b27-b21f-9c48dc0bb1da" />
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/b9ba0988-cda2-4156-bce2-060c51e0cbba" />
+
+### Video Pruebas:
+
+
+https://github.com/user-attachments/assets/8e5e80d4-b00c-48f8-a83c-849fab69fd53
 
 
 ### Ejecución de Pruebas y Reporte de Errores
