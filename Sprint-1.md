@@ -295,15 +295,15 @@ Durante el Sprint 1 se implementaron las funcionalidades principales definidas e
 
 Las funcionalidades desarrolladas en el Sprint 1 incluyen:
 
-Accesibilidad de la interfaz mediante lector de pantalla (TalkBack).
-Solicitud y gestión de permisos necesarios (GPS, micrófono y audio).
-Obtención y actualización de la ubicación del usuario mediante GPS.
-Selección de destinos dentro del campus universitario.
-Generación de rutas accesibles entre un origen y un destino.
-Navegación guiada mediante instrucciones por voz.
-Indicaciones auditivas en puntos clave de la ruta.
-Notificación al llegar al destino mediante vibración.
-Carga del mapa del campus al iniciar la aplicación.
+- Accesibilidad de la interfaz mediante lector de pantalla (TalkBack).
+- Solicitud y gestión de permisos necesarios (GPS, micrófono y audio).
+- Obtención y actualización de la ubicación del usuario mediante GPS.
+- Selección de destinos dentro del campus universitario.
+- Generación de rutas accesibles entre un origen y un destino.
+- Navegación guiada mediante instrucciones por voz.
+- Indicaciones auditivas en puntos clave de la ruta.
+- Notificación al llegar al destino mediante vibración.
+- Carga del mapa del campus al iniciar la aplicación.
 
 Para validar el cumplimiento funcional, se diseñaron y ejecutaron casos de prueba funcionales basados en los criterios de aceptación de cada historia de usuario. Como resultado de las pruebas ejecutadas, la mayoría de las funcionalidades fueron aprobadas correctamente; sin embargo, se identificaron algunos errores que fueron registrados como bugs en la herramienta de gestión del proyecto, específicamente relacionados con la visualización de mensajes accesibles cuando se rechazan permisos y la confirmación por voz del destino seleccionado. Estos errores se encuentran pendientes de corrección para el siguiente sprint.
 
