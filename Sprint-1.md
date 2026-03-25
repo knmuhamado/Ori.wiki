@@ -187,15 +187,19 @@ Se ejecutaron los casos de prueba definidos para validar el funcionamiento del s
 
 | ID     | Descripción | HU Asociada | Estado |
 |--------|------------|------------|--------|
-| BUG-01 | El sistema no muestra mensaje accesible cuando se rechaza un permiso | HU-02 | Pendiente |
-| BUG-02 | La confirmación por voz del destino no se reproduce correctamente | HU-04 | Pendiente |
+| BUG-01 | No se muestra mensaje accesible cuando se rechaza un permiso | HU-02 | Corregido |
+| BUG-02 | La confirmación por voz del destino no se reproduce correctamente | HU-04 | Corregido |
+| BUG-03 | Las instrucciones por voz presentan retraso durante la navegación | HU-06 | Pendiente |
+| BUG-04 | La vibración no se activa al llegar al destino | HU-07 | Pendiente |
 
 ### Conexión HU-CP-Errores
 
 | HU    | Caso de Prueba | Resultado | Bug    |
 |-------|---------------|----------|--------|
-| HU-02 | CP-02-02      | ❌       | BUG-01 |
-| HU-04 | CP-04-01      | ❌       | BUG-02 |
+| HU-02 | CP-02-02 | ❌ | BUG-01 |
+| HU-04 | CP-04-01 | ❌ | BUG-02 |
+| HU-06 | CP-06-01 | ❌ | BUG-03 |
+| HU-07 | CP-07-01 | ❌ | BUG-04 |
 
 # Calidad del Software
 
