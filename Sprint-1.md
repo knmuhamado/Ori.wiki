@@ -148,8 +148,6 @@ Dado que la ruta está activa
 Cuando el usuario avanza  
 Entonces debe recibir instrucciones por voz
 
-
-
 ### CP-06-02
 Dado un cambio de dirección  
 Cuando el usuario llega a un punto clave  
@@ -170,10 +168,16 @@ Dado un botón interactivo
 Cuando el usuario lo selecciona  
 Entonces debe ser leído correctamente
 
+
+
 ### CP-09-01
-Dado que la app inicia
-Cuando se carga el sistema
+Dado que la app inicia  
+Cuando se carga el sistema  
 Entonces los datos de navegación deben estar disponibles para generar rutas
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/cc72e652-f917-4b27-b21f-9c48dc0bb1da" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/b9ba0988-cda2-4156-bce2-060c51e0cbba" />
+
 
 ### Ejecución de Pruebas y Reporte de Errores
 
@@ -183,17 +187,17 @@ Se ejecutaron los casos de prueba definidos para validar el funcionamiento del s
 
 | Caso de Prueba | HU    | Resultado | Evidencia | Bug    |
 |----------------|-------|----------|----------|--------|
-| CP-01-01       | HU-01 | ✅       | Captura  | -      |
+| CP-01-01       | HU-01 | ✅       | Video    | -      |
 | CP-02-01       | HU-02 | ✅       | Captura  | -      |
-| CP-02-02       | HU-02 | ❌       | Video    | BUG-01 |
+| CP-02-02       | HU-02 | ✅       | Captura    | BUG-01 |
 | CP-03-01       | HU-03 | ✅       | Captura  | -      |
-| CP-04-01       | HU-04 | ❌       | Audio    | BUG-02 |
+| CP-04-01       | HU-04 | ✅       | Video    | BUG-02 |
 | CP-05-01       | HU-05 | ✅       | Captura  | -      |
-| CP-06-01       | HU-06 | ✅       | Video    | -      |
-| CP-06-02       | HU-06 | ✅       | Video    | -      |
-| CP-07-01       | HU-07 | ✅       | Video    | -      |
-| CP-08-01       | HU-08 | ✅       | Captura  | -      |
-| CP-08-02       | HU-08 | ✅       | Captura  | -      |
+| CP-06-01       | HU-06 | ❌       | Video    | BUG-03 |
+| CP-06-02       | HU-06 | ❌       | Video    | -      |
+| CP-07-01       | HU-07 | ✅       | Video    | BUG-04 |
+| CP-08-01       | HU-08 | ✅       | Video  | -      |
+| CP-08-02       | HU-08 | ✅       | Video  | -      |
 | CP-09-01       | HU-09 | ✅       | Captura  | -      |
 
 **Registro de Errores**
