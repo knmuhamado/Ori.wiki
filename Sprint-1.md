@@ -112,15 +112,24 @@ Dado que el usuario abre la app por primera vez
 Cuando el sistema solicita permisos  
 Entonces debe solicitar GPS, micrófono y audio
 
+<img width="200" alt="image" alt="image" src="https://github.com/user-attachments/assets/473762c5-3344-4515-b27c-7d3e587f8fe8" />
+
+
 ### CP-02-02
 Dado que el usuario rechaza un permiso  
 Cuando intenta usar una funcionalidad dependiente  
 Entonces el sistema debe mostrar un mensaje accesible
 
+<img width="200" alt="image" alt="image" src="https://github.com/user-attachments/assets/962e7abc-0301-4c75-8074-d6eef20b1aa4" />
+<img width="200" alt="image" alt="image" src="https://github.com/user-attachments/assets/044d97ee-555f-4dd0-82b5-bd178f75d9a0" />
+
+
 ### CP-03-01
 Dado que el GPS está activo  
 Cuando el usuario inicia la app  
 Entonces la ubicación debe actualizarse en tiempo real
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/d6796c94-e54c-4923-b753-ade3810afd10" />
 
 ### CP-04-01
 Dado que el usuario usa la lista  
@@ -132,10 +141,14 @@ Dado un origen y destino definidos
 Cuando se solicita la ruta  
 Entonces el sistema debe generar una ruta accesible
 
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/bc7431a5-1120-4069-b192-868e3fa72636" />
+
 ### CP-06-01
 Dado que la ruta está activa  
 Cuando el usuario avanza  
 Entonces debe recibir instrucciones por voz
+
+
 
 ### CP-06-02
 Dado un cambio de dirección  
@@ -158,9 +171,9 @@ Cuando el usuario lo selecciona
 Entonces debe ser leído correctamente
 
 ### CP-09-01
-Dado que la app inicia  
-Cuando se carga el sistema  
-Entonces el mapa del campus debe estar disponible
+Dado que la app inicia
+Cuando se carga el sistema
+Entonces los datos de navegación deben estar disponibles para generar rutas
 
 ### Ejecución de Pruebas y Reporte de Errores
 
@@ -276,25 +289,7 @@ Estas prácticas contribuyen a mantener un software seguro, confiable y alineado
 
 # Desarrollo de código
 
-### Cumplimiento funcional
-
-Durante el Sprint 1 se implementaron las funcionalidades principales definidas en las historias de usuario, con el objetivo de desarrollar un Producto Mínimo Viable (MVP) funcional de la aplicación Ori. El cumplimiento funcional se verificó mediante la ejecución de casos de prueba funcionales asociados a cada historia de usuario, lo que permitió validar que el sistema cumple con los requisitos definidos para este sprint.
-
-Las funcionalidades desarrolladas en el Sprint 1 incluyen:
-
-Accesibilidad de la interfaz mediante lector de pantalla (TalkBack).
-Solicitud y gestión de permisos necesarios (GPS, micrófono y audio).
-Obtención y actualización de la ubicación del usuario mediante GPS.
-Selección de destinos dentro del campus universitario.
-Generación de rutas accesibles entre un origen y un destino.
-Navegación guiada mediante instrucciones por voz.
-Indicaciones auditivas en puntos clave de la ruta.
-Notificación al llegar al destino mediante vibración.
-Carga del mapa del campus al iniciar la aplicación.
-
-Para validar el cumplimiento funcional, se diseñaron y ejecutaron casos de prueba funcionales basados en los criterios de aceptación de cada historia de usuario. Como resultado de las pruebas ejecutadas, la mayoría de las funcionalidades fueron aprobadas correctamente; sin embargo, se identificaron algunos errores que fueron registrados como bugs en la herramienta de gestión del proyecto, específicamente relacionados con la visualización de mensajes accesibles cuando se rechazan permisos y la confirmación por voz del destino seleccionado. Estos errores se encuentran pendientes de corrección para el siguiente sprint.
-
-En general, el equipo logró cumplir con el desarrollo de las funcionalidades planificadas para el Sprint 1, logrando un MVP funcional que permite a un usuario seleccionar un destino dentro del campus universitario y recibir instrucciones de navegación por voz para llegar a su destino de manera autónoma. Esto demuestra que se alcanzó el objetivo principal del sprint y que el sistema cumple con los requisitos funcionales definidos inicialmente. 
+### Cumplimiento funcional 
 
 ### Gestión técnica del desarrollo
 
