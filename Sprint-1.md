@@ -198,8 +198,8 @@ Se ejecutaron los casos de prueba definidos para validar el funcionamiento del s
 | CP-04-01       | HU-04 | ✅       | Video    | BUG-02 |
 | CP-05-01       | HU-05 | ✅       | Captura  | -      |
 | CP-06-01       | HU-06 | ❌       | Video    | BUG-03 |
-| CP-06-02       | HU-06 | ❌       | Video    | -      |
-| CP-07-01       | HU-07 | ✅       | Video    | BUG-04 |
+| CP-06-02       | HU-06 | ✅       | Video    | -      |
+| CP-07-01       | HU-07 | ❌       | Video    | BUG-04 |
 | CP-08-01       | HU-08 | ✅       | Video  | -      |
 | CP-08-02       | HU-08 | ✅       | Video  | -      |
 | CP-09-01       | HU-09 | ✅       | Captura  | -      |
