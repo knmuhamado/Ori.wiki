@@ -341,3 +341,7 @@ Finalmente, las versiones estables se almacenan en main.
 
 Además, el repositorio contiene todo el código fuente del MVP desarrollado en el Sprint 1, lo que permite llevar control de cambios, trabajo colaborativo y respaldo del proyecto.
 
+# Evidencia ceremonias: 
+
+Link carpeta de Google Drive con las fotos: https://drive.google.com/drive/folders/1NIeIh_qRS7HZoPiMELal3P7ZUi7lW34y?usp=sharing
+
