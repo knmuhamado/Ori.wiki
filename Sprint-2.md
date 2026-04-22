@@ -161,8 +161,41 @@ Cuando se detecta un bug:
 
 
 # Desarrollo de código
-
 ## Cumplimiento funcional
+
+Durante el Sprint 2, el equipo logró avanzar en la consolidación del MVP mediante la implementación de nuevas funcionalidades orientadas a mejorar la precisión de la navegación y la experiencia del usuario.
+
+Las funcionalidades desarrolladas se enfocaron en:
+
+Corrección automática de desviación de ruta (HU-10)
+Cálculo dinámico de la distancia restante (HU-11)
+Confirmaciones periódicas de progreso (HU-12)
+Exploración de puntos de interés cercanos (HU-13)
+Consulta de información básica y ampliada (HU-14 y HU-15)
+Información sonora de puntos de referencia (HU-16)
+
+El cumplimiento funcional se validó mediante casos de prueba diseñados para cada historia de usuario, incluyendo escenarios de uso normal y flujos alternativos.
+
+### Resultados
+Se implementaron correctamente funcionalidades clave como:
+Detección de desviación de ruta
+Confirmaciones periódicas durante la navegación
+Exploración de puntos cercanos
+Se identificaron fallas en:
+Actualización de distancia en tiempo real (HU-11)
+Visualización de información ampliada (HU-15)
+Reproducción de información sonora (HU-16)
+
+Estas fallas fueron detectadas mediante pruebas automáticas, lo que evidencia un proceso de desarrollo estructurado.
+
+### Gestión de calidad
+Se corrigieron errores detectados en el Sprint 1, como problemas de vibración y retrasos en audio
+Se implementaron pruebas:
+Unitarias
+Integración
+End-to-End
+
+Esto permitió validar tanto funcionalidades individuales como el flujo completo del sistema.
 
 ## Gestión técnica del desarrollo
 
