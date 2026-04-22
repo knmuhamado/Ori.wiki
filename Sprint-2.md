@@ -182,6 +182,7 @@ Se implementaron correctamente funcionalidades clave como:
 - Detección de desviación de ruta
 - Confirmaciones periódicas durante la navegación
 - Exploración de puntos cercanos
+
 Se identificaron fallas en:
 - Actualización de distancia en tiempo real (HU-11)
 - Visualización de información ampliada (HU-15)
