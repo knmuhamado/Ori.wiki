@@ -24,26 +24,119 @@
 
 # Pruebas automáticas de software
 
-### Estrategia de Pruebas Automáticas
+## Estrategia de Pruebas
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |---------------|----------------|---------------|
-| HU-01 Interfaz inicial accesible y amigable | Golden + Escenarios | Permite validar que la interfaz accesible se mantenga consistente y usable |
+| HU-01 Interfaz inicial accesible y amigable | Golden + Escenarios | Permite validar que la interfaz accesible se mantenga consistente |
 | HU-02 Gestión accesible de permisos del sistema | Escenarios + E2E | Permite validar aceptación y rechazo de permisos |
 | HU-03 Ubicación GPS en tiempo real | Unitarias + Integración | Permite validar obtención y actualización de ubicación |
-| HU-04 Selección accesible de destino | Escenarios + E2E | Permite validar la selección de destinos mediante accesibilidad |
-| HU-05 Generación de rutas accesibles | Unitarias + Propiedades | Permite validar que las rutas generadas sean correctas |
-| HU-06 Navegación guiada con instrucciones por voz (TTS) | Integración + E2E | Permite validar reproducción de instrucciones durante navegación |
-| HU-07 Confirmación háptica al llegar al destino | Unitarias + Integración | Permite validar activación correcta de vibración |
-| HU-08 Compatibilidad total con lector de pantalla (TalkBack) | Integración + Escenarios | Permite validar accesibilidad con lector de pantalla |
-| HU-09 Integración del mapa oficial del campus | Integración + E2E | Permite validar carga correcta del mapa |
-| HU-10 Detección y corrección automática de desviación de ruta | Escenarios + E2E | Permite validar recalculo de ruta al desviarse |
-| HU-11 Cálculo dinámico de distancia restante | Unitarias + Integración | Permite validar cálculo continuo de distancia |
-| HU-12 Confirmaciones periódicas de progreso en la ruta | Integración + Performance | Permite validar frecuencia de confirmaciones |
-| HU-13 Exploración de puntos de interés cercanos (POIs) | Escenarios + Integración | Permite validar detección de lugares cercanos |
-| HU-14 Consulta de información básica de destinos | Unitarias + Escenarios | Permite validar visualización de información |
-| HU-15 Visualización de información ampliada de lugares | Escenarios + Golden | Permite validar visualización consistente |
-| HU-16 Información sonora de puntos de referencia durante el recorrido | Integración + E2E | Permite validar reproducción de información durante recorrido |
+| HU-04 Selección accesible de destino | Escenarios + E2E | Permite validar selección de destinos |
+| HU-05 Generación de rutas accesibles | Unitarias + Propiedades | Permite validar generación correcta de rutas |
+| HU-06 Navegación guiada con instrucciones por voz | Integración + E2E | Permite validar navegación completa |
+| HU-07 Confirmación háptica al llegar al destino | Unitarias + Integración | Permite validar vibración |
+| HU-08 Compatibilidad con TalkBack | Integración + Escenarios | Permite validar accesibilidad |
+| HU-09 Integración del mapa del campus | Integración + E2E | Permite validar carga del mapa |
+| HU-10 Corrección automática de desviación | Escenarios + E2E | Permite validar recalculo de ruta |
+| HU-11 Cálculo dinámico de distancia restante | Unitarias + Integración | Permite validar cálculo dinámico |
+| HU-12 Confirmaciones periódicas | Integración + Performance | Permite validar frecuencia |
+| HU-13 Exploración de puntos cercanos | Escenarios + Integración | Permite validar detección |
+| HU-14 Consulta de información básica | Unitarias + Escenarios | Permite validar información |
+| HU-15 Información ampliada de lugares | Escenarios + Golden | Permite validar visualización |
+| HU-16 Información sonora de puntos de referencia | Integración + E2E | Permite validar audio |
+
+
+## Cobertura — Sprint 2
+
+### HU-10 — Detección y corrección automática de desviación de ruta
+
+**Happy Path**
+- Usuario inicia navegación
+- Usuario sigue la ruta correctamente
+- La aplicación mantiene la ruta
+
+**Flujo Alternativo**
+- Usuario se desvía
+- La aplicación detecta desviación
+- La aplicación recalcula la ruta
+
+
+### HU-11 — Cálculo dinámico de distancia restante
+
+**Happy Path**
+- Usuario inicia navegación
+- La distancia se actualiza en tiempo real
+
+**Flujo Alternativo**
+- Cambio de ubicación abrupto
+- La aplicación recalcula distancia
+
+
+### HU-12 — Confirmaciones periódicas de progreso
+
+**Happy Path**
+- Usuario avanza
+- La aplicación da confirmaciones periódicas
+
+**Flujo Alternativo**
+- Usuario no avanza
+- La aplicación genera advertencia
+
+
+### HU-13 — Exploración de puntos de interés
+
+**Happy Path**
+- Usuario activa exploración
+- Se detectan lugares cercanos
+
+**Flujo Alternativo**
+- No hay lugares cercanos
+- La aplicación informa ausencia
+
+
+### HU-14 — Consulta de información básica
+
+**Happy Path**
+- Usuario consulta destino
+- Se muestra información básica
+
+**Flujo Alternativo**
+- No hay información disponible
+- Se muestra mensaje accesible
+
+
+### HU-15 — Información ampliada de lugares
+
+**Happy Path**
+- Usuario abre información ampliada
+- Se muestra detalle
+
+**Flujo Alternativo**
+- Información no disponible
+- Se muestra mensaje
+
+
+### HU-16 — Información sonora de puntos de referencia
+
+**Happy Path**
+- Usuario pasa cerca de punto de referencia
+- Se reproduce audio
+
+**Flujo Alternativo**
+- No hay punto de referencia
+- No se reproduce audio
+
+## Manejo de Bugs
+
+Durante la ejecución de pruebas se identifican errores que son registrados y corregidos. 
+
+Cuando se detecta un bug:
+
+- Se documenta el error
+- Se corrige la funcionalidad
+- Se agrega una prueba automática de regresión
+
+Esto permite evitar que los errores reaparezcan en futuras versiones y mejora la estabilidad del sistema.
 
 # Desarrollo de código
 
