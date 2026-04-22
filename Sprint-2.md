@@ -449,4 +449,9 @@ Esto permitió validar tanto funcionalidades individuales como el flujo completo
 
 ## Gestión técnica del desarrollo
 
+### ¿Se usaron adecuadamente las herramientas de desarrollo como Git?
+Sí, se utilizaron adecuadamente herramientas de control de versiones como Git, siguiendo el flujo de trabajo basado en Gitflow. Esto permitió una organización clara del desarrollo, manejo de ramas para nuevas funcionalidades y control de versiones eficiente durante todo el proyecto.
 
+### ¿El repositorio contiene todo el código correspondiente al MVP?
+
+Sí, el repositorio contiene todo el código correspondiente al MVP. Sin embargo, algunas funcionalidades aún presentan comportamientos no completamente estables, especialmente en el sistema de navegación. También existen aspectos en proceso de mejora, como la visualización de mapas en modo offline y ajustes generales de optimización y limpieza del código.
