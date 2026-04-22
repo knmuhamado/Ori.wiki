@@ -136,7 +136,29 @@ Cuando se detecta un bug:
 - Se corrige la funcionalidad
 - Se agrega una prueba automática de regresión
 
-Esto permite evitar que los errores reaparezcan en futuras versiones y mejora la estabilidad del sistema.
+## Casos de Prueba — Sprint 2
+
+| Caso de Prueba | HU | Descripción | Resultado | Bug |
+|----------------|----|-------------|-----------|-----|
+| CP-10-01 | HU-10 | Detectar desviación de ruta y recalcular automáticamente | ✅ | - | 
+| CP-10-02 | HU-10 | Notificar por voz cuando se recalcula la ruta | ✅ | - |
+| CP-10-04 | HU-10 | Detectar orientación al inicio de la ruta |  | ❌ | - |
+| CP-11-01 | HU-11 | Actualizar distancia restante en tiempo real | ❌ | - |
+| CP-11-02 | HU-11 | Recalcular distancia cuando cambia la ubicación | ✅ | - | 
+| CP-12-01 | HU-12 | Confirmaciones periódicas durante navegación | ✅ | - | 
+| CP-13-01 | HU-13 | Detectar puntos de interés cercanos | ✅ | - |
+| CP-14-01 | HU-14 | Mostrar información básica del destino | ✅ | - |
+| CP-15-01 | HU-15 | Mostrar información ampliada del lugar | ❌ | - | 
+| CP-15-02 | HU-15 | Regresar correctamente a navegación | ✅ | - |
+| CP-16-01 | HU-16 | Reproducir información sonora en puntos de referencia | ❌ | - |
+
+## Bugs
+
+| Bug | Historia de Usuario | Descripción | Estado |
+|-----|---------------------|-------------|--------|
+| BUG-03 | HU-06 | Retraso en las instrucciones por voz | ✅ Corregido |
+| BUG-04 | HU-07 | No se activa vibración al llegar al destino | ✅ Corregido |
+
 
 # Desarrollo de código
 
