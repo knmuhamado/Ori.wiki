@@ -51,9 +51,214 @@
 
 # Protocolo Pruebas de Usabilidad
 
+Link del protocolo ejecutado: https://drive.google.com/file/d/19b6sc9s9vXg2vFcWMgU3EuEngvWa0pQi/view?usp=sharing
+
+Link con evidencias del encuentro: https://drive.google.com/drive/folders/1cTZeZEluuABJPByR76CQTEmeS4BqeGXq
+
 ## Tareas 
 
+### ¿Las tareas están redactadas de forma comprensible?
+
+Sí. Las tareas son claras y comprensibles para el público objetivo. Cada una cuenta con título, escenario e instrucción, lo que facilitó su ejecución durante la sesión. La estructura permitió que los participantes entendieran qué se esperaba de ellos sin necesidad de aclaraciones adicionales por parte del equipo.
+
+### ¿Las tareas representan objetivos reales del usuario?
+
+Sí. Las tareas fueron diseñadas considerando las necesidades reales de una persona ciega que necesita orientarse dentro del campus universitario. Se incluyeron aspectos que desde la perspectiva del equipo podrían pasar desapercibidos, como la exploración inicial de la aplicación, la posición cómoda del celular durante el recorrido, la velocidad preferida del TalkBack y la navegación tanto en espacios abiertos como en zonas de alto flujo de personas. Esto permitió obtener información valiosa desde la perspectiva del usuario objetivo.
+
 ## Hipótesis y preguntas 
+
+### ¿Las hipótesis están formuladas con base en el diseño o supuestos previos?
+
+Sí. Las hipótesis se fundamentaron en dos fuentes principales: la experiencia previa compartida por Mauricio, persona con discapacidad visual que participó en una sesión anterior, y las inquietudes surgidas durante el proceso de desarrollo de la aplicación. Ambas fuentes permitieron formular supuestos informados sobre el comportamiento esperado de la aplicación y sus usuarios.
+
+### ¿Las preguntas de investigación están alineadas con las tareas?
+
+Sí. Las preguntas son concretas y están directamente relacionadas con cada tarea. Su propósito es confirmar o refutar la información aportada por los usuarios durante la ejecución, permitiendo así contrastar los supuestos con la experiencia real.
+
+### ¿Los criterios de evaluación son medibles?
+
+Sí. Los criterios se definen en términos de tasa de éxito por número de usuarios, lo que permite una evaluación objetiva. Sin embargo, para próximas iteraciones se propone complementar con métricas de tiempo: realizar primero el recorrido de referencia con miembros del equipo para establecer un tiempo base y luego compararlo con el tiempo de los usuarios durante la prueba, considerando que estos pueden tardar más debido a las características del contexto.
+
+## Errores a corregir para la próxima prueba
+
+### Selección de lugares y horario: 
+Es necesario evitar lugares con alto flujo de personas, como la cafetería central al mediodía. Para la próxima prueba se recomienda, según indicaciones de la profesora Liliana en la clase de pruebas de usabilidad, elegir destinos menos transitados o ajustar el horario de realización.
+
+### Material impreso para el equipo: 
+Se debe imprimir el protocolo de guía para cada integrante, de forma que no sea necesario manejarlo desde el celular durante la sesión. Dividir el documento por secciones claramente diferenciadas facilita el seguimiento durante la prueba.
+
+### Registro de respuestas: 
+Se recomienda grabar en audio las respuestas de los usuarios para capturar con mayor fidelidad cómo se expresan, permitiendo que sus comentarios sean abiertos y no estén limitados a lo que el anotador alcanza a registrar por escrito. Esto también permite que la información pueda ser compartida entre los integrantes de manera fidedigna y que cada uno identifique elementos a corregir desde su perspectiva.
+
+## Ideas para el próximo protocolo de usabilidad
+
+Una vez mejorada la generación de rutas e incorporadas nuevas funcionalidades como descripciones ampliadas de lugares, lista de favoritos, selección de destinos desde la pantalla de Cerca de ti y patrones de vibración, se propone explorar destinos más alejados y variados dentro del campus, incluyendo aquellos para los que en esta prueba no se logró generar una ruta. Esto permitirá validar las mejoras realizadas y detectar nuevas oportunidades de ajuste antes de la entrega final.
+
+Asimismo, se propone implementar pruebas basadas en cronómetro y criterios más exactos. Al final de cada sesión se sugiere aplicar las siguientes preguntas de experiencia general, adicionales a las de las hipótesis:
+
+1. ¿Cómo describirías tu experiencia general con la aplicación?
+2. ¿Qué fue lo más fácil de usar? 
+3. ¿Qué fue lo más difícil durante el recorrido? 
+4. ¿En algún momento te sentiste frustrado? ¿Por qué? 
+5. ¿Te sentiste seguro usando la aplicación? 
+6. ¿Te resultó fácil aprender a usarla? 
+7. ¿Hubo algo que no supieras cómo hacer? 
+8. ¿Las instrucciones se entendieron fácilmente? 
+9. ¿Hubo momentos en que el audio no fue claro? 
+10. ¿Qué mejorarías de la aplicación? 
+11. ¿Qué funcionalidad te gustaría que tuviera? ¿Agregarías algo nuevo? 
+12. ¿Eliminarías algo?
+
+## Cosas para seguir haciendo
+
+1. Hacer una introducción con contextualización del usuario antes de iniciar la prueba.
+ 
+2. Tomar videos como evidencia de la funcionalidad por parte de uno de los integrantes o acompañantes. 
+
+3. Validar primero cómo usa el usuario la aplicación y cómo se desplaza por ella, y a partir de ahí continuar con las partes de navegación y desplazamiento físico. 
+
+4. Preparar una versión resumida del protocolo que permita a los integrantes guiarse durante la sesión sin necesidad de consultar el documento completo.
+
+### Guion corto para la prueba de usabilidad: 
+
+Duración total: 1:30 a 3:00 p.m. Preparación: 1:30 a 2:00 p.m. Pruebas con usuarios: 2:00 a 3:00 p.m.
+
+1. Preparación del equipo (1:30 a 2:00 p.m.): 
+
+Verificar que la aplicación Ori esté instalada en los celulares, que TalkBack esté activado, que el cronómetro esté listo y que haya papel y lápiz disponibles para anotaciones.
+
+2. Asignación de roles:
+
+El guía explica la prueba, hace las preguntas iniciales y hace las preguntas finales. Los anotadores, que son todos los integrantes del equipo presentes, registran cada uno el tiempo de recorrido, los errores, la ubicación reportada por la aplicación, las dudas del usuario y los comentarios del usuario.
+
+3. Contextualización del usuario: 
+
+El guía dice: "Hola, muchas gracias por participar en esta prueba. Estamos evaluando una aplicación llamada Ori, que busca ayudar a personas ciegas a orientarse dentro del campus universitario. Durante la prueba te pediremos usar la aplicación para llegar a un lugar dentro de la universidad. Nosotros te acompañaremos durante el recorrido únicamente por seguridad, pero no podremos darte indicaciones para llegar al destino. No estamos evaluando tu desempeño, sino la aplicación. Si algo no funciona o es difícil de usar, eso nos ayuda mucho a mejorarla."
+
+4. Preguntas previas: 
+
+-Hipótesis TalkBack: ¿Utilizas el TalkBack por defecto de Android o algún otro lector de pantalla? ¿A qué velocidad utilizas normalmente el TalkBack?
+
+-Hipótesis descripción de lugares: ¿Qué lugares consideras más importantes cuando intentas ubicarte en una universidad? ¿Preferirías buscar lugares por categorías o por voz?
+
+-Hipótesis navegación: ¿Te resulta más fácil orientarte en espacios abiertos o en lugares cerrados como pasillos o bloques?
+
+-Hipótesis ubicación del celular: ¿Dónde sueles llevar el celular cuando caminas? ¿Te resulta cómodo sostener el celular en la mano mientras caminas?
+
+-Hipótesis retraso de instrucciones: ¿Has utilizado aplicaciones de navegación antes? ¿Alguna vez has tenido problemas con retrasos en instrucciones de navegación?
+
+5. Inicio de la tarea: 
+
+El guía dice: "Ahora te pediremos que utilices la aplicación para buscar un destino dentro del campus y seguir las instrucciones para llegar a él."
+Destino asignado: Usuario 1 → Cafetería. Usuario 2 → Bloque 33.
+
+6. Durante el recorrido:
+
+El anotador registra el tiempo total, los errores o desvíos, si el usuario duda, si entiende las instrucciones y si la ubicación de la aplicación coincide con la real. En algunos momentos se pregunta: "Según la aplicación, ¿en qué bloque o lugar crees que estás?", y se registra si coincide con la realidad. Solo se interviene si hay riesgo de seguridad.
+
+7. Preguntas posteriores: 
+
+-Hipótesis TalkBack: ¿Pudiste identificar los botones de la aplicación usando TalkBack? ¿Pudiste saber cuáles eran los lugares cercanos?
+
+-Hipótesis descripciones: ¿La descripción del lugar te ayudó a entender qué tipo de espacio era? ¿Preferirías tener una descripción más detallada opcional?
+
+-Hipótesis navegación: ¿Las instrucciones fueron claras durante el recorrido? ¿Hubo momentos en los que no supieras hacia dónde dirigirte?
+
+-Hipótesis ubicación del celular: ¿Dónde llevaste el celular durante el recorrido? ¿Te resultó cómodo recibir las instrucciones en esa posición?
+
+-Hipótesis retraso: ¿Sentiste que las instrucciones llegaban a tiempo? ¿Hubo momentos en que la aplicación tardó en dar indicaciones?
+
+8. Cierre:
+El guía dice: "Muchas gracias por participar en esta prueba. Tus comentarios nos ayudan mucho a mejorar la aplicación."
+
+
+## Resultados
+
+Aclaración sobre la muestra: 
+De los dos participantes convocados, Hugo y William, solo William pudo completar el recorrido de navegación. Hugo participó en las preguntas previas pero no realizó el desplazamiento físico. Por esta razón, las hipótesis relacionadas con la navegación se validan únicamente con base en la experiencia de William, lo que debe tenerse en cuenta al interpretar los resultados.
+
+Hallazgos técnicos identificados durante la prueba: 
+
+Durante la sesión se detectaron cuatro problemas técnicos que deben corregirse antes de la próxima iteración.
+
+El primero es que la interfaz gráfica no se adapta correctamente cuando el usuario tiene configurado un tamaño de fuente mayor al predeterminado del sistema, lo que provoca que algunos botones queden ocultos fuera de la pantalla.
+
+El segundo es que los íconos de la interfaz no están correctamente etiquetados para TalkBack, por lo que no se leen de forma adecuada. Adicionalmente, hay elementos como títulos decorativos que deberían eliminarse o reformularse para no generar ruido auditivo innecesario.
+
+El tercero, y más crítico, es que la aplicación no emite ninguna notificación cuando el usuario llega al destino. Esto generó confusión directa en William, quien no supo en ningún momento si había llegado al lugar indicado o si debía seguir avanzando.
+
+El cuarto es que la ubicación reportada por la aplicación al final del recorrido no coincidía con la ubicación real del usuario, lo que agravó la incertidumbre causada por la ausencia de notificación de llegada.
+
+Respuestas a las preguntas previas:
+
+-Hipótesis TalkBack
+1.¿Utilizas el TalkBack por defecto de Android o algún otro lector de pantalla? Hugo respondió que utiliza Android pero que prefiere Eloquence como lector de pantalla principal.
+
+2. ¿A qué velocidad utilizas normalmente el TalkBack? Hugo respondió que a velocidad 30.
+
+-Hipótesis descripción de lugares
+
+1. ¿Qué lugares consideras más importantes cuando intentas ubicarte en una universidad? Hugo respondió que la guía táctil.
+
+2. ¿Preferirías buscar lugares por categorías o por voz? Hugo respondió que por categorías.
+
+-Hipótesis navegación
+1. ¿Te resulta más fácil orientarte en espacios abiertos o en lugares cerrados como pasillos o bloques? Hugo respondió que en espacios abiertos.
+
+-Hipótesis ubicación del celular
+
+1.¿Dónde sueles llevar el celular cuando caminas? Hugo respondió que en el bolsillo.
+
+2.¿Te resulta cómodo sostener el celular en la mano mientras caminas? Hugo respondió que no.
+
+-Hipótesis retraso de instrucciones
+
+1. ¿Has utilizado aplicaciones de navegación antes? Hugo respondió que sí.
+
+2. ¿Alguna vez has tenido problemas con retrasos en instrucciones de navegación? Hugo respondió que no.
+
+Respuestas a las preguntas posteriores:
+-Hipótesis TalkBack
+
+1. ¿Pudiste identificar los botones de la aplicación usando TalkBack? Hugo: sí. William: sí.
+
+2. ¿Pudiste saber cuáles eran los lugares cercanos? Hugo: sí. William: sí.
+
+-Hipótesis descripciones
+
+1. ¿La descripción del lugar te ayudó a entender qué tipo de espacio era? Hugo: sí. William: sí.
+
+2. ¿Preferirías tener una descripción más detallada opcional? Hugo respondió que como está se entiende lo suficiente. William respondió que la descripción actual es suficiente.
+
+-Hipótesis navegación (solo William, único usuario que completó el recorrido)
+
+1. ¿Las instrucciones fueron claras durante el recorrido? William respondió que sí, pero que son pocas instrucciones para guiarse con confianza a lo largo del trayecto.
+
+2. ¿Hubo momentos en los que no supieras hacia dónde dirigirte? William respondió que sí, en dos momentos concretos: al inicio del recorrido, porque no tenía suficiente orientación para arrancar, y al final, porque la aplicación no emitió ninguna notificación de llegada. Esta combinación de ausencia de notificación y ubicación en el momento generó desorientación al cierre del recorrido y es el hallazgo más crítico de la prueba.
+
+-Hipótesis ubicación del celular (solo William)
+
+1. ¿Dónde llevaste el celular durante el recorrido? William respondió que en la mano.
+
+2. ¿Te resultó cómodo recibir las instrucciones en esa posición? William respondió que sí.
+
+-Hipótesis retraso (solo William)
+
+1. ¿Sentiste que las instrucciones llegaban a tiempo? William respondió que sí, pero que falta la notificación de llegada.
+
+2. ¿Hubo momentos en que la aplicación tardó en dar indicaciones? William señaló que el problema no fue un retraso en las instrucciones durante el recorrido, sino que la aplicación nunca notificó que había llegado al destino.
+
+## Conclusión por hipótesis
+La hipótesis sobre compatibilidad con TalkBack se confirmó parcialmente: los botones y lugares cercanos fueron reconocidos por ambos usuarios, pero persisten problemas de etiquetado en íconos y elementos redundantes que deben corregirse.
+
+La hipótesis sobre descripciones de lugares se confirmó: ambos usuarios consideraron la descripción actual suficiente para comprender el tipo de espacio.
+
+La hipótesis sobre navegación en distintos ambientes se confirmó parcialmente: William logró completar el recorrido, pero la falta de instrucciones al inicio, la ausencia de notificación de llegada y la ubicación incorrecta al final comprometieron la experiencia de navegación de forma significativa.
+
+La hipótesis sobre la posición del celular se confirmó: William prefirió llevar el celular en la mano y lo encontró cómodo para recibir instrucciones durante el desplazamiento.
+
+La hipótesis sobre retraso de instrucciones se confirmó con una observación crítica: no se registraron retrasos durante el recorrido, pero el flujo de instrucciones está incompleto porque la notificación de llegada nunca se emitió, lo que afecta directamente la confianza del usuario al finalizar el trayecto.
+
 
 # Pruebas automáticas de software
 
