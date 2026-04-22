@@ -288,6 +288,7 @@ La hipótesis sobre retraso de instrucciones se confirmó con una observación c
 | HU-15 Información ampliada de lugares | Escenarios + Golden | Permite validar visualización |
 | HU-16 Información sonora de puntos de referencia | Integración + E2E | Permite validar audio |
 
+<img width="566" height="553" alt="image" src="https://github.com/user-attachments/assets/218d40f3-128e-44b6-a365-86e98c75602b" />
 
 ## Cobertura — Sprint 2
 
