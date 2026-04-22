@@ -175,22 +175,26 @@ Cuando se detecta un bug:
 |----------------|----|-------------|-----------|-----|
 | CP-10-01 | HU-10 | Detectar desviación de ruta y recalcular automáticamente | ✅ | - | 
 | CP-10-02 | HU-10 | Notificar por voz cuando se recalcula la ruta | ✅ | - |
-| CP-10-04 | HU-10 | Detectar orientación al inicio de la ruta |  | ❌ | - |
-| CP-11-01 | HU-11 | Actualizar distancia restante en tiempo real | ❌ | - |
+| CP-10-04 | HU-10 | Detectar orientación al inicio de la ruta | ❌ | BUG-05 |
+| CP-11-01 | HU-11 | Actualizar distancia restante en tiempo real | ❌ | BUG-06 |
 | CP-11-02 | HU-11 | Recalcular distancia cuando cambia la ubicación | ✅ | - | 
 | CP-12-01 | HU-12 | Confirmaciones periódicas durante navegación | ✅ | - | 
 | CP-13-01 | HU-13 | Detectar puntos de interés cercanos | ✅ | - |
 | CP-14-01 | HU-14 | Mostrar información básica del destino | ✅ | - |
-| CP-15-01 | HU-15 | Mostrar información ampliada del lugar | ❌ | - | 
+| CP-15-01 | HU-15 | Mostrar información ampliada del lugar | ❌ | BUG-07 | 
 | CP-15-02 | HU-15 | Regresar correctamente a navegación | ✅ | - |
-| CP-16-01 | HU-16 | Reproducir información sonora en puntos de referencia | ❌ | - |
+| CP-16-01 | HU-16 | Reproducir información sonora en puntos de referencia | ❌ | BUG-08|
 
-## Bugs
+## Bugs — Sprint 2
 
 | Bug | Historia de Usuario | Descripción | Estado |
 |-----|---------------------|-------------|--------|
 | BUG-03 | HU-06 | Retraso en las instrucciones por voz | ✅ Corregido |
 | BUG-04 | HU-07 | No se activa vibración al llegar al destino | ✅ Corregido |
+| BUG-05 | HU-10 | No detecta correctamente la orientación del usuario al inicio de la ruta | ✅ Corregido |
+| BUG-06 | HU-11 | La distancia restante no se actualiza en tiempo real | ❌ Pendiente |
+| BUG-07 | HU-15 | La información ampliada del lugar no se muestra de manera acccesible | ❌ Pendiente |
+| BUG-08 | HU-16 | No se reproduce la información sonora en puntos de referencia | ❌ Pendiente |
 
 
 # Desarrollo de código
