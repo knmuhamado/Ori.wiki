@@ -2,9 +2,42 @@
 
 ## Finanzas
 
-### Presupuesto pre-operación
+### Presupuesto Pre-Operación
 
-### Presupuesto de la operación 
+#### Tabla de presupuesto
+
+| RUBROS | UNIDAD | COSTO UNITARIO (COP) | CANTIDAD | SUBTOTAL (COP) |
+|--------|--------|----------------------|----------|----------------|
+| PERSONAL (equipo desarrollo) | Mes | 1000000 | 4 personas x 2 meses | 8000000 |
+| EQUIPOS (uso y adecuación) | Unidad | 1350000 | 2 | 2700000 |
+| LICENCIAS / ACTIVOS DIGITALES | Licencia | 120000 | 4 | 480000 |
+| TRANSPORTE | Mes | 60000 | 4 personas x 2 meses | 480000 |
+| REGISTRO PROPIEDAD INTELECTUAL (proyección) | Unidad | 500000 | 1 | 500000 |
+| PUBLICIDAD (validación piloto) | Campaña | 300000 | 1 | 300000 |
+
+**TOTAL: 12460000 COP**
+
+### Presupuesto de la Operación
+
+#### Costos Fijos (mensuales)
+
+| Rubro | Valor mensual (COP) |
+|------|--------------------|
+| Servicios en la nube (Firebase / hosting / APIs) | 255000 |
+| Mantenimiento técnico (soporte parcial) | 850000 |
+| Actualización de datos y mapas | 170000 |
+
+**Total costos fijos: 1275000 COP / mes**
+
+#### Costos Variables
+
+| Rubro | Valor por usuario (COP) |
+|------|------------------------|
+| Consumo de APIs (mapas, voz, ubicación) | 350 |
+| Uso de almacenamiento | 200 |
+| Procesamiento de datos | 200 |
+
+**Costo variable estimado: 750 COP por usuario/mes**
 
 ## Riesgos
 
