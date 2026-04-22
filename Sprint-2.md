@@ -43,11 +43,129 @@
 
 ### Inventario de riesgos
 
+| ID | Riesgo | Descripción |
+|----|--------|-------------|
+| R1 | Baja precisión del GPS | La ubicación puede presentar errores significativos |
+| R2 | Fallo en cálculo de rutas | Rutas incorrectas o no óptimas |
+| R3 | Información desactualizada | Cambios físicos no reflejados en el sistema |
+| R4 | Fallo en TTS/accesibilidad | Usuario no recibe instrucciones auditivas |
+| R5 | Consumo alto de batería | Uso continuo de GPS y procesamiento |
+| R6 | Problemas de rendimiento | Lags o bloqueos en la aplicación |
+| R7 | Dependencia de APIs externas | Fallo en servicios como OSRM |
+| R8 | Riesgo de seguridad física | Usuario guiado a zonas peligrosas |
+| R9 | Mala experiencia de usuario | Interfaz no intuitiva o poco accesible |
+| R10 | Problemas de conectividad | Falta de internet afecta funcionalidades |
+
 ### Matriz de probabilidad e impacto 
+
+**Escala:**
+- Probabilidad: Baja (1), Media (2), Alta (3)
+- Impacto: Bajo (1), Medio (2), Alto (3)
+
+| Riesgo | Probabilidad | Impacto | Nivel |
+|--------|-------------|---------|--------|
+| R1 GPS | 3 | 3 | 🔴 Alto |
+| R2 Rutas | 2 | 3 | 🔴 Alto |
+| R3 Datos | 2 | 2 | 🟡 Medio |
+| R4 TTS | 2 | 3 | 🔴 Alto |
+| R5 Batería | 3 | 2 | 🟡 Medio |
+| R6 Performance | 2 | 2 | 🟡 Medio |
+| R7 APIs | 2 | 3 | 🔴 Alto |
+| R8 Seguridad | 1 | 3 | 🔴 Crítico |
+| R9 UX | 2 | 2 | 🟡 Medio |
+| R10 Internet | 3 | 2 | 🟡 Medio |
+
+**Interpretación:**
+- 🔴 Alto / Crítico → Requiere mitigación inmediata  
+- 🟡 Medio → Monitoreo constante  
+- 🟢 Bajo → Riesgo controlado  
 
 ### Matriz RACI
 
+**Roles:**
+- **SM** → Scrum Master  
+- **DB** → Desarrollador Backend
+- **DF** → Desarrollador Frontend
+- **UX** → Diseñador de experiencia  
+- **QA** → Tester  
+
+| Riesgo | R (Responsable) | A (Aprueba) | C (Consulta) | I (Informa) |
+|--------|----------------|------------|--------------|-------------|
+| R1 GPS | DB | SM | UX | QA |
+| R2 Rutas | DB | SM | QA | UX |
+| R3 Datos | DB | SM | DEV | QA |
+| R4 TTS | DF | SM | UX | QA |
+| R5 Batería | DB | SM | QA | UX |
+| R6 Performance | DB | SM | QA | QA|
+| R7 APIs | DB | SM | DEV | QA |
+| R8 Seguridad | DB | SM | UX | Todos |
+| R9 UX | UX | SM | DF | QA |
+| R10 Internet | DB | SM | DB | QA |
+
 ### Estrategias de mitigación
+
+#### 🔴 R1 — Baja precisión del GPS
+- Implementación de tolerancias (10–15 metros)
+- Recalculo dinámico de rutas
+- Ajuste basado en nodos del grafo
+
+---
+
+#### 🔴 R2 — Fallo en rutas
+- Validación con múltiples escenarios
+- Uso de rutas alternativas
+- Registro de errores (logs)
+
+---
+
+#### 🔴 R4 — Fallo en TTS
+- Uso de accesibilidad nativa (`SemanticsService`)
+- Mensajes claros y concisos
+- Validación con herramientas como TalkBack
+
+---
+
+#### 🔴 R7 — Dependencia de APIs externas
+- Implementación de caché de rutas
+- Modo offline básico
+- Alternativas locales (grafo en JSON)
+
+---
+
+#### 🔴 R8 — Seguridad del usuario (CRÍTICO)
+- Evitar rutas por zonas no seguras
+- Inclusión de alertas auditivas
+- Validación de accesibilidad física
+
+---
+
+#### 🟡 R5 — Consumo de batería
+- Optimización en frecuencia de actualización
+- Evitar cálculos innecesarios
+
+---
+
+#### 🟡 R6 — Rendimiento
+- Uso de cargas diferidas (lazy loading)
+- Optimización de renderizado
+- Procesamiento eficiente
+
+---
+
+#### 🟡 R10 — Conectividad
+- Almacenamiento local de datos críticos
+- Mensajes informativos en modo offline
+
+---
+
+La gestión de riesgos en esta aplicación es crítica debido a su impacto directo en la seguridad y autonomía del usuario. 
+
+Se priorizan riesgos relacionados con:
+- Precisión de navegación
+- Accesibilidad
+- Seguridad física
+
+Las estrategias implementadas buscan garantizar una experiencia confiable, accesible y segura para personas con discapacidad visual.
 
 # Protocolo Pruebas de Usabilidad
 
