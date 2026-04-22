@@ -169,12 +169,14 @@ El anotador registra el tiempo total, los errores o desvíos, si el usuario duda
 -Hipótesis retraso: ¿Sentiste que las instrucciones llegaban a tiempo? ¿Hubo momentos en que la aplicación tardó en dar indicaciones?
 
 8. Cierre:
+
 El guía dice: "Muchas gracias por participar en esta prueba. Tus comentarios nos ayudan mucho a mejorar la aplicación."
 
 
 ## Resultados
 
 Aclaración sobre la muestra: 
+
 De los dos participantes convocados, Hugo y William, solo William pudo completar el recorrido de navegación. Hugo participó en las preguntas previas pero no realizó el desplazamiento físico. Por esta razón, las hipótesis relacionadas con la navegación se validan únicamente con base en la experiencia de William, lo que debe tenerse en cuenta al interpretar los resultados.
 
 Hallazgos técnicos identificados durante la prueba: 
@@ -191,58 +193,61 @@ El cuarto es que la ubicación reportada por la aplicación al final del recorri
 
 Respuestas a las preguntas previas:
 
--Hipótesis TalkBack
+-Hipótesis TalkBack:
+
 1.¿Utilizas el TalkBack por defecto de Android o algún otro lector de pantalla? Hugo respondió que utiliza Android pero que prefiere Eloquence como lector de pantalla principal.
 
 2. ¿A qué velocidad utilizas normalmente el TalkBack? Hugo respondió que a velocidad 30.
 
--Hipótesis descripción de lugares
+-Hipótesis descripción de lugares:
 
 1. ¿Qué lugares consideras más importantes cuando intentas ubicarte en una universidad? Hugo respondió que la guía táctil.
 
 2. ¿Preferirías buscar lugares por categorías o por voz? Hugo respondió que por categorías.
 
--Hipótesis navegación
+-Hipótesis navegación: 
+
 1. ¿Te resulta más fácil orientarte en espacios abiertos o en lugares cerrados como pasillos o bloques? Hugo respondió que en espacios abiertos.
 
--Hipótesis ubicación del celular
+-Hipótesis ubicación del celular:
 
 1.¿Dónde sueles llevar el celular cuando caminas? Hugo respondió que en el bolsillo.
 
 2.¿Te resulta cómodo sostener el celular en la mano mientras caminas? Hugo respondió que no.
 
--Hipótesis retraso de instrucciones
+-Hipótesis retraso de instrucciones: 
 
 1. ¿Has utilizado aplicaciones de navegación antes? Hugo respondió que sí.
 
 2. ¿Alguna vez has tenido problemas con retrasos en instrucciones de navegación? Hugo respondió que no.
 
 Respuestas a las preguntas posteriores:
--Hipótesis TalkBack
+
+-Hipótesis TalkBack:
 
 1. ¿Pudiste identificar los botones de la aplicación usando TalkBack? Hugo: sí. William: sí.
 
 2. ¿Pudiste saber cuáles eran los lugares cercanos? Hugo: sí. William: sí.
 
--Hipótesis descripciones
+-Hipótesis descripciones: 
 
 1. ¿La descripción del lugar te ayudó a entender qué tipo de espacio era? Hugo: sí. William: sí.
 
 2. ¿Preferirías tener una descripción más detallada opcional? Hugo respondió que como está se entiende lo suficiente. William respondió que la descripción actual es suficiente.
 
--Hipótesis navegación (solo William, único usuario que completó el recorrido)
+-Hipótesis navegación (solo William, único usuario que completó el recorrido):
 
 1. ¿Las instrucciones fueron claras durante el recorrido? William respondió que sí, pero que son pocas instrucciones para guiarse con confianza a lo largo del trayecto.
 
 2. ¿Hubo momentos en los que no supieras hacia dónde dirigirte? William respondió que sí, en dos momentos concretos: al inicio del recorrido, porque no tenía suficiente orientación para arrancar, y al final, porque la aplicación no emitió ninguna notificación de llegada. Esta combinación de ausencia de notificación y ubicación en el momento generó desorientación al cierre del recorrido y es el hallazgo más crítico de la prueba.
 
--Hipótesis ubicación del celular (solo William)
+-Hipótesis ubicación del celular (solo William): 
 
 1. ¿Dónde llevaste el celular durante el recorrido? William respondió que en la mano.
 
 2. ¿Te resultó cómodo recibir las instrucciones en esa posición? William respondió que sí.
 
--Hipótesis retraso (solo William)
+-Hipótesis retraso (solo William): 
 
 1. ¿Sentiste que las instrucciones llegaban a tiempo? William respondió que sí, pero que falta la notificación de llegada.
 
