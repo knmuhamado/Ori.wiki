@@ -90,6 +90,8 @@ Los problemas considerados críticos para la interacción de usuarios con discap
 
 ## Guía 
 
+https://github.com/user-attachments/assets/6634c4e3-f37e-4649-9dd0-a8981560a41a
+
 # Despliegue de la aplicación 
 
 ## Despliegue 
