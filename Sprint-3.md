@@ -303,7 +303,7 @@ La aplicación se distribuye actualmente mediante APK debido a las limitaciones 
 
 ### Descarga
 
-[Agregar enlace del APK aquí]
+[APK](https://drive.google.com/file/d/1Gk-PAOrzjAgPbGZ6IByvYBJpmCcHC1mo/view?usp=sharing)
 
 # Desarrollo de código
 
@@ -484,8 +484,6 @@ Las pruebas estuvieron enfocadas en evaluar:
 * comprensión de puntos de referencia,
 * y experiencia general del usuario durante los recorridos.
 
-[Imagen de pruebas de usabilidad]
-
 
 ## Pruebas de usabilidad
 
@@ -508,8 +506,6 @@ Los usuarios realizaron recorridos guiados utilizando la aplicación mientras el
 * comportamiento de la navegación,
 * y comentarios generales sobre la experiencia.
 
-[Imagen del protocolo de pruebas]
-
 
 ## Resultados obtenidos
 
@@ -528,9 +524,6 @@ También se identificaron oportunidades de mejora relacionadas con:
 * y estabilidad de ciertas funciones contextuales.
 
 Estos hallazgos permitieron corregir errores y mejorar progresivamente el MVP durante los distintos sprints.
-
-[Imagen de resultados o evidencias]
-
 
 
 # 3. Informe Final de Riesgos
