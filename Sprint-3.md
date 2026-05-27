@@ -134,7 +134,7 @@ Antes de usar Ori se recomienda:
 
 ## 2. Video tutorial
 
-Como complemento a este manual, el equipo preparó un video tutorial donde se muestra el flujo completo de uso de la aplicación dentro del campus.
+Como complemento a este manual, el equipo preparó el video tutorial.
 
 https://github.com/user-attachments/assets/6634c4e3-f37e-4649-9dd0-a8981560a41a
 
