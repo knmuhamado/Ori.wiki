@@ -94,11 +94,204 @@ https://github.com/user-attachments/assets/6634c4e3-f37e-4649-9dd0-a8981560a41a
 
 # Despliegue de la aplicación 
 
-## Despliegue 
+## Introducción
 
-## Accesabilidad 
+Ori es una aplicación móvil Android enfocada en accesibilidad y navegación asistida dentro del campus universitario. Debido a la naturaleza de la aplicación, el sistema depende directamente de funcionalidades nativas del dispositivo, como:
 
-## Documentación
+* GPS en tiempo real
+* Vibración háptica
+* Audio e instrucciones TTS
+* Servicios de accesibilidad mediante TalkBack
+* Sensores y orientación del dispositivo
+
+Por esta razón, el despliegue del proyecto presenta diferencias importantes frente al despliegue tradicional de aplicaciones web.
+
+---
+
+# Investigación de Opciones de Despliegue
+
+Durante el Sprint 2 se realizó una investigación de distintas alternativas de despliegue y distribución para aplicaciones móviles Android, evaluando principalmente:
+
+* costo,
+* facilidad de mantenimiento,
+* accesibilidad para pruebas,
+* compatibilidad con Android,
+* y posibilidad de automatización.
+
+Las opciones evaluadas fueron las siguientes:
+
+## 1. Google Play Console
+
+Google Play Console es la plataforma oficial para publicar aplicaciones Android en Google Play.
+
+### Ventajas
+
+* Distribución pública y profesional
+* Actualizaciones automáticas
+* Soporte para despliegue continuo
+* Gestión de versiones y testers
+* Alta escalabilidad
+
+### Desventajas
+
+* Requiere una cuenta de desarrollador de pago
+* Tiene un costo único obligatorio
+* Requiere procesos adicionales de publicación y revisión
+* Exige políticas de privacidad y configuración avanzada
+
+### Resultado
+
+Aunque era la opción más completa y escalable, no fue seleccionada debido a las limitaciones económicas y al alcance académico del proyecto.
+
+## 2. Firebase App Distribution
+
+Firebase App Distribution permite compartir versiones APK con testers de forma privada.
+
+### Ventajas
+
+* Integración sencilla con Android Studio
+* Compatible con CI/CD
+* Distribución rápida de versiones
+* Permite pruebas internas
+
+### Desventajas
+
+* Requiere configuración adicional con Firebase
+* Algunas funcionalidades avanzadas dependen de servicios externos
+* No proporciona publicación pública real
+* La administración de testers puede volverse limitada
+
+### Resultado
+
+Se consideró una buena opción para pruebas internas, pero no se implementó debido a restricciones de tiempo y porque el alcance del proyecto priorizaba la validación funcional local.
+
+## 3. AWS Device Farm
+
+AWS Device Farm permite ejecutar pruebas automáticas en dispositivos reales en la nube.
+
+### Ventajas
+
+* Pruebas reales en múltiples dispositivos
+* Automatización avanzada
+* Integración con pipelines de testing
+
+### Desventajas
+
+* Costos asociados al uso continuo
+* Configuración más compleja
+* Enfocado principalmente en testing y no distribución final
+
+### Resultado
+
+No fue seleccionado debido a su complejidad y costo para un proyecto académico.
+
+## 4. Microsoft App Center
+
+Microsoft App Center ofrece compilación, testing y distribución de aplicaciones móviles.
+
+### Ventajas
+
+* Integración con despliegue continuo
+* Distribución de APKs
+* Soporte para automatización
+
+### Desventajas
+
+* Dependencia de servicios externos
+* Requiere configuración adicional
+* Algunas funcionalidades fueron descontinuadas o limitadas
+
+### Resultado
+
+Se descartó debido a limitaciones de mantenimiento y compatibilidad futura.
+
+---
+
+## Decisión de Despliegue
+
+Después de evaluar las alternativas disponibles, se decidió realizar un despliegue manual mediante APK firmado.
+
+Esta decisión se tomó considerando:
+
+* el alcance académico del proyecto,
+* la necesidad de ejecutar la aplicación en dispositivos físicos reales,
+* las limitaciones de costo de las plataformas oficiales,
+* y la prioridad de validar funcionalidades de accesibilidad y navegación.
+
+El despliegue mediante APK permitió:
+
+* instalar la aplicación directamente en dispositivos Android,
+* ejecutar pruebas funcionales reales,
+* validar integración con GPS y TalkBack,
+* y distribuir versiones de manera sencilla entre los integrantes del equipo y usuarios de prueba.
+
+## Proceso de Despliegue
+
+### Generación del APK
+
+El APK fue generado desde Android Studio utilizando el proceso de compilación del proyecto Android.
+
+### Pasos realizados
+
+1. Abrir el proyecto en Android Studio
+2. Ejecutar el proceso de compilación
+3. Generar el APK firmado
+4. Verificar la compilación sin errores
+5. Transferir el APK al dispositivo Android
+6. Instalar manualmente la aplicación
+7. Validar funcionamiento en dispositivo físico
+
+## Validación del Despliegue
+
+Una vez instalada la aplicación, se realizaron pruebas para verificar:
+
+* funcionamiento correcto de la navegación,
+* acceso al GPS,
+* reproducción de instrucciones por voz,
+* funcionamiento de vibración,
+* compatibilidad con TalkBack,
+* y ejecución estable de la aplicación.
+
+Además, el APK fue utilizado durante:
+
+* pruebas funcionales,
+* pruebas automáticas,
+* pruebas de accesibilidad,
+* y pruebas de usabilidad con usuarios.
+
+## Accesibilidad de la Aplicación
+
+Aunque la aplicación no fue desplegada públicamente en una tienda oficial, el APK puede ser instalado en cualquier dispositivo Android compatible.
+
+Esto permitió:
+
+* compartir la aplicación fácilmente,
+* ejecutar pruebas en múltiples dispositivos,
+* validar accesibilidad real,
+* y realizar demostraciones funcionales del sistema.
+
+Todas las funcionalidades accesibles fueron probadas utilizando TalkBack y configuraciones de accesibilidad de Android.
+
+## Seguridad y Resiliencia del Proceso
+
+El despliegue manual mediante APK se realizó siguiendo un proceso controlado para reducir errores de instalación y asegurar estabilidad.
+
+Se verificó:
+
+* compatibilidad mínima de Android,
+* permisos requeridos,
+* funcionamiento del GPS,
+* y acceso correcto a funcionalidades nativas.
+
+Además, cada nueva versión del APK fue validada antes de ser distribuida.
+
+## APK de la Aplicación
+
+La aplicación se distribuye actualmente mediante APK debido a las limitaciones de despliegue gratuito para aplicaciones móviles Android.
+
+### Descarga
+
+[Agregar enlace del APK aquí]
 
 # Desarrollo de código
 
