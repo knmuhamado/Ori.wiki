@@ -136,7 +136,13 @@ Antes de usar Ori se recomienda:
 
 Como complemento a este manual, el equipo preparó el video tutorial.
 
-https://github.com/user-attachments/assets/6634c4e3-f37e-4649-9dd0-a8981560a41a
+Con talkback
+
+https://github.com/user-attachments/assets/ac44a216-713f-4e06-9c6a-5c05c4be867b
+
+Sin talkback
+
+https://github.com/user-attachments/assets/86e562ed-36ba-4044-a374-7c1f2f673802
 
 ## 3. Primer uso: tutorial, validación, bienvenida y permisos
 
