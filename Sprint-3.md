@@ -307,6 +307,95 @@ La aplicación se distribuye actualmente mediante APK debido a las limitaciones 
 
 # Desarrollo de código
 
+## Cumplimiento funcional
+
+Durante el Sprint 3, el equipo continuó fortaleciendo el MVP mediante la implementación de funcionalidades enfocadas en escalabilidad, administración del sistema y mejora de la experiencia de navegación accesible.
+
+Las funcionalidades desarrolladas fueron:
+
+* Validación de compatibilidad básica del dispositivo (HU-21)
+* Soporte multi-campus (HU-23)
+* Carga administrativa de mapas (HU-24)
+* Gestión administrativa de POIs y metadatos (HU-25)
+* Tutorial accesible inicial (HU-27)
+* Pausar, reanudar o finalizar navegación (HU-28)
+* Repetición de la última instrucción por comando (HU-29)
+
+Estas funcionalidades permitieron ampliar el alcance del sistema, incorporando herramientas administrativas y mejoras orientadas a la accesibilidad y control de navegación.
+
+El cumplimiento funcional fue validado mediante pruebas funcionales, pruebas automáticas y validaciones manuales realizadas sobre los nuevos flujos implementados.
+
+### Resultados
+
+Durante este sprint se logró implementar correctamente funcionalidades clave como:
+
+* Gestión y carga dinámica de mapas
+* Soporte para múltiples campus
+* Tutorial inicial accesible para nuevos usuarios
+* Controles de navegación para pausar, reanudar y finalizar recorridos
+* Repetición de instrucciones mediante comandos accesibles
+
+Además, se mejoró la capacidad administrativa del sistema mediante la gestión de puntos de interés y metadatos asociados a los mapas.
+
+Las pruebas realizadas permitieron validar la integración de estas funcionalidades dentro del MVP y asegurar compatibilidad con las funcionalidades implementadas en sprints anteriores.
+
+## Gestión de calidad
+
+Para garantizar estabilidad y calidad del sistema, se continuó utilizando una estrategia de pruebas automáticas y validaciones funcionales sobre las nuevas funcionalidades desarrolladas.
+
+Se ejecutaron pruebas:
+
+* Unitarias
+* Integración
+* End-to-End
+* Escenarios de accesibilidad
+
+Esto permitió validar tanto la lógica individual de los componentes como la experiencia completa del usuario dentro del sistema de navegación.
+
+También se realizaron pruebas específicas relacionadas con:
+
+* compatibilidad del dispositivo,
+* carga de mapas,
+* comandos accesibles,
+* y control de navegación en tiempo real.
+
+## Gestión técnica del desarrollo
+
+### ¿Se usaron adecuadamente las herramientas de desarrollo como Git?
+
+Sí, se continuó utilizando Git como sistema de control de versiones siguiendo un flujo de trabajo organizado basado en ramas y control de cambios por funcionalidades.
+
+Esto permitió:
+
+* separación adecuada de funcionalidades,
+* integración controlada de cambios,
+* seguimiento del desarrollo,
+* y trabajo colaborativo entre los integrantes del equipo.
+
+Además, las pruebas automáticas fueron ejecutadas durante el desarrollo para validar estabilidad antes de integrar nuevas funcionalidades al MVP.
+
+
+### ¿El repositorio contiene todo el código correspondiente al MVP?
+
+Sí, el repositorio contiene el código correspondiente a las funcionalidades implementadas durante el Sprint 3 y a los componentes desarrollados en sprints anteriores.
+
+Actualmente, el MVP incluye funcionalidades relacionadas con:
+
+* navegación accesible,
+* generación de rutas,
+* soporte multi-campus,
+* administración de mapas y puntos de interés,
+* accesibilidad mediante TalkBack,
+* y control interactivo de navegación.
+
+El repositorio también incluye:
+
+* documentación técnica,
+* pruebas automáticas,
+* casos de prueba,
+* manejo de bugs,
+* y configuración necesaria para la ejecución del proyecto.
+
 # Informe extra
 
 # Evidencias ceremonias
