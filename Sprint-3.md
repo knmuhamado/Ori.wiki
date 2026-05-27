@@ -98,11 +98,382 @@ Los problemas considerados críticos para la interacción de usuarios con discap
 
 
 
-# Manual de usuarios
+# Manual de usuario
 
-## Guía 
+Este manual está dirigido a las personas con discapacidad visual que usan **Ori** (también identificada en el código como CampusGuía EAFIT) para desplazarse de forma autónoma dentro del campus de la Universidad EAFIT, así como a sus acompañantes, familiares o personal universitario que deseen apoyar su uso.
+
+Ori es una aplicación móvil para Android, gratuita, compatible con **TalkBack**, que combina **GPS, instrucciones por voz, vibración y un mapa cartográfico del campus** para guiar al usuario paso a paso desde su ubicación actual hasta cualquier destino dentro de EAFIT.
+
+Lectura recomendada: este manual está pensado para leerse con un lector de pantalla. Los títulos están organizados jerárquicamente para que puedas navegar por encabezados.
+
+## 1. Antes de empezar
+
+### Requisitos del dispositivo
+- Celular Android con sistema operativo Android 8 o superior.
+- GPS activado.
+- Motor de **texto a voz (TTS)** instalado y configurado en español (Google Text-to-Speech viene preinstalado en la mayoría de dispositivos Android; si falta, puede descargarse gratis desde Play Store).
+- Vibración disponible (recomendado, no obligatorio).
+- Conexión a internet (recomendado al primer uso para descargar la dirección por voz; los mapas del campus vienen incluidos en la aplicación y funcionan sin conexión).
+- TalkBack activado si eres usuario de lector de pantalla. Ori también funciona sin TalkBack: en ese caso, las instrucciones se entregan por voz a través del altavoz del teléfono y por vibración.
+
+> Nota: Ori funciona **solo en orientación vertical** (retrato). Aunque rotes el teléfono, la pantalla se mantiene en vertical para garantizar una experiencia consistente.
+
+### Instalación
+Ori se distribuye actualmente mediante un **APK firmado**. Para instalarla:
+
+1. Descarga el APK desde el enlace proporcionado por el equipo del proyecto.
+2. Acepta la instalación de aplicaciones desde fuentes desconocidas si el sistema lo solicita (Ajustes → Seguridad → Instalar apps desconocidas).
+3. Toca el archivo descargado e instala normalmente.
+4. Abre la aplicación buscando el ícono **CampusGuía** o **Ori** en tu menú de aplicaciones.
+
+### Configuración recomendada de TalkBack
+Antes de usar Ori se recomienda:
+- Tener TalkBack activado (Ajustes → Accesibilidad → TalkBack).
+- Ajustar la velocidad de habla a tu preferencia personal.
+- Verificar que el motor de voz del sistema esté en español.
+
+## 2. Video tutorial
+
+Como complemento a este manual, el equipo preparó un video tutorial donde se muestra el flujo completo de uso de la aplicación dentro del campus.
 
 https://github.com/user-attachments/assets/6634c4e3-f37e-4649-9dd0-a8981560a41a
+
+## 3. Primer uso: tutorial, validación, bienvenida y permisos
+
+La primera vez que abras Ori, la aplicación te llevará por cuatro pantallas en este orden:
+
+1. **Tutorial inicial** — te explica cómo funciona la app.
+2. **Validación de compatibilidad** — comprueba que tu dispositivo cumple con los requisitos.
+3. **Pantalla de bienvenida** — confirma que estás listo para empezar.
+4. **Pantalla de permisos** — pide acceso a la ubicación y al micrófono.
+
+A partir de la segunda vez que abras la aplicación, Ori se saltará automáticamente las pantallas que ya hayas completado y te llevará directo a la pantalla principal.
+
+### 3.1 Tutorial inicial
+
+El tutorial se adapta automáticamente según si tienes **TalkBack** (o VoiceOver) activado o no.
+
+**Modo accesible (TalkBack/VoiceOver encendido):**
+
+- Verás una sola pantalla con todo el contenido del tutorial en un bloque continuo. TalkBack lo lee a su propio ritmo, sin interferencias.
+- En la esquina superior derecha encontrarás el botón **"Saltar"** (toca dos veces para cerrar el tutorial e ir a la app).
+- Al final de la pantalla está el botón verde **"Cerrar tutorial"**.
+
+**Modo animado (sin TalkBack):**
+
+- El tutorial avanza solo, paso por paso, con voz propia.
+- Cada paso muestra una barra de progreso *"Paso X de 6"* en la parte superior.
+- En la esquina superior derecha tienes el botón **"Saltar"** disponible en cualquier momento.
+- Al terminar los 6 pasos aparecen dos botones:
+  - **"Repetir tutorial"** — vuelve a empezar desde el primer paso.
+  - **"Terminar tutorial"** — cierra el tutorial y continúa con la app.
+
+**Contenido de los 6 pasos del tutorial:**
+
+1. **Bienvenida** — qué es CampusGuía y cuánto dura el tutorial.
+2. **Compatibilidad con tu lector de pantalla** — confirma que funciona con TalkBack y VoiceOver, y recuerda el gesto de "tocar dos veces para activar".
+3. **Cómo empezar** — explica que verás los tres lugares más cercanos al llegar a la pantalla principal.
+4. **Explorar más destinos** — cómo buscar por categorías (bloques, baños, cafeterías, etc.).
+5. **Guía por voz durante el recorrido** — qué instrucciones recibirás y cuándo vibrará el teléfono.
+6. **Listo para empezar** — qué pasa si te alejas del camino o pierdes GPS.
+
+> ¿Quieres ver el tutorial de nuevo más adelante? En la pantalla de bienvenida (sección 3.3) toca el botón **"Ayuda"** y elige **"Repetir tutorial"**.
+
+### 3.2 Validación de compatibilidad
+
+Después del tutorial, Ori revisa que tu celular tenga todo lo necesario para funcionar correctamente. La pantalla se llama **"Validando..."** y comprueba cuatro componentes:
+
+| Componente | ¿Es crítico? | Qué pasa si no está disponible |
+|------------|--------------|--------------------------------|
+| **GPS** | Sí | Bloquea la app y muestra el botón **"Reintentar"** después de pedirte activar el GPS. |
+| **Voz (TTS)** | Sí | Bloquea la app y te pide instalar Google Text-to-Speech desde Play Store en español. |
+| **Vibración** | No | Advertencia: continuarás sin retroalimentación háptica. |
+| **TalkBack** | No | Advertencia: la app sigue funcionando, pero la experiencia es menos accesible. |
+
+TalkBack irá anunciando el resultado de cada chequeo: *"GPS correcto. Voz correcta. Vibración correcta. TalkBack activado."*
+
+Tres escenarios posibles:
+
+- **Todo en orden:** Ori anuncia *"Tu dispositivo es completamente compatible con CampusGuía. Continuando automáticamente."* y avanza solo en 2 segundos.
+- **Solo advertencias** (vibración o TalkBack faltantes): aparece el botón **"Continuar a permisos"**. Toca dos veces para seguir.
+- **Falla crítica** (GPS o TTS): se abre un cuadro de diálogo *"Componentes necesarios no disponibles"* con un botón **"Reintentar"** que vuelve a ejecutar la validación cuando hayas corregido el problema.
+
+> Esta pantalla **solo aparece la primera vez**. Si la pasaste correctamente, las siguientes veces Ori la omite.
+
+### 3.3 Pantalla de bienvenida
+
+Cuando termines la validación, llegas a la pantalla de bienvenida. TalkBack anunciará automáticamente:
+
+> *"Bienvenido a CampusGuía. Aplicación de navegación para el campus universitario EAFIT. El botón Iniciar navegación se encuentra al centro de la pantalla."*
+
+La pantalla contiene tres elementos principales, en este orden de lectura:
+
+1. **Título de la aplicación** — *"CampusGuía"*.
+2. **Botón "Iniciar navegación"** — al centro de la pantalla. Toca dos veces para comenzar.
+3. **Botón "Ayuda"** — debajo. Toca dos veces para abrir un diálogo con instrucciones breves y la opción **"Repetir tutorial"**.
+
+Pista para acompañantes: el fondo es azul oscuro con buen contraste; el botón principal es azul medio con un ícono de "play".
+
+### 3.4 Pantalla de permisos
+
+Después de tocar "Iniciar navegación", Ori abre la pantalla de **Permisos necesarios** y solicita en orden:
+
+1. **Ubicación** — necesaria para conocer dónde estás dentro del campus y para guiarte por los caminos y edificios con instrucciones precisas de a dónde girar.
+2. **Micrófono** — necesario si deseas decir tu destino con tu voz en lugar de seleccionarlo de la lista.
+
+Pasos:
+
+1. Toca dos veces el botón **"Conceder permisos"**.
+2. Cuando Android muestre el cuadro de diálogo de **Ubicación**, elige **"Permitir solo mientras se usa la aplicación"**.
+3. Cuando aparezca el cuadro de **Micrófono**, elige **"Permitir"** si quieres usar comandos de voz, o **"Denegar"** si no piensas usarlos (la app seguirá funcionando).
+4. Cuando ambos permisos hayan sido procesados, el botón cambia a **"Iniciar navegación"** (verde, si concediste todo) o **"Continuar (limitado)"** (naranja, si denegaste alguno). Tócalo dos veces para continuar.
+
+Notas importantes:
+- Si bloqueas un permiso por accidente, puedes activarlo después desde **Ajustes del teléfono → Aplicaciones → CampusGuía → Permisos**.
+- Una vez aceptados los permisos, Ori **no volverá a mostrarte esta pantalla**: la próxima vez que abras la aplicación irá directo a la pantalla principal.
+
+## 4. Pantalla principal
+
+Una vez que los permisos están listos, accedes a la pantalla principal. TalkBack anunciará:
+
+> *"Pantalla principal de CampusGuía. Siete categorías disponibles."*
+
+La pantalla está organizada de arriba abajo en cuatro zonas:
+
+### 4.1 Encabezado de ubicación
+
+Un encabezado azul con tu **ubicación actual**. Ori detecta automáticamente si estás dentro o fuera del campus:
+
+- **Dentro del campus:** muestra el nombre del lugar donde te encuentras (ejemplo: *"Bloque 33"*) y la etiqueta *"Universidad EAFIT, Medellín"*.
+- **Fuera del campus:** muestra *"Fuera del campus"* junto con la dirección obtenida mediante el servicio Nominatim (calle, barrio, ciudad).
+- **Sin GPS o sin permisos:** muestra mensajes como *"Buscando ubicación..."*, *"GPS desactivado"* o *"Permiso denegado"*, junto con la acción sugerida.
+
+### 4.2 Tarjeta "Guía por voz activa" (solo durante navegación)
+
+Cuando tienes una ruta activa aparece una tarjeta verde con:
+
+- La instrucción actual (por ejemplo *"Camina recto 25 metros"*).
+- El número de **pasos restantes**.
+- Un botón **"Detener voz"** para silenciar la guía sin abandonar el mapa.
+
+Esta tarjeta solo es visible mientras estás navegando.
+
+### 4.3 Sección "Cerca de ti"
+
+Si Ori ya detectó tu ubicación, verás una sección con los **tres lugares más cercanos** ordenados por distancia. Cada elemento muestra:
+
+- Nombre del lugar.
+- Distancia en metros (o kilómetros si está lejos).
+- TalkBack lo lee como: *"Bloque 33, a 45 metros. Toca dos veces para navegar."*
+
+Al final hay un botón **"Ver más opciones cercanas"** que abre una lista completa de los 10 lugares más cercanos.
+
+### 4.4 Botón "Modo Exploración"
+
+Justo antes de la cuadrícula de categorías encontrarás el botón **"Exploración: activada / desactivada"**. Este modo permite que Ori **te anuncie automáticamente los lugares cercanos mientras caminas**, sin necesidad de iniciar una navegación hacia un destino. Es útil cuando quieres conocer el entorno o moverte sin rumbo fijo.
+
+- Toca dos veces para activarlo. TalkBack confirmará: *"Modo exploración activado. Escucharás anuncios de lugares al caminar."*
+- Toca dos veces de nuevo para desactivarlo.
+- Cuando inicias una navegación hacia un destino, el modo exploración se pausa automáticamente y se reactiva al terminar la ruta.
+- Tu preferencia queda guardada: si lo activas hoy, seguirá activado la próxima vez que abras la app.
+
+### 4.5 Categorías
+
+Debajo aparece el encabezado *"¿A dónde quieres ir?"* y una cuadrícula con las siete categorías de lugares del campus:
+
+| Ícono | Categoría | Qué incluye |
+|-------|-----------|-------------|
+| 🍽️ | **Cafeterías** | Cafeterías y zonas de alimentación del campus. |
+| 🏢 | **Bloques** | Edificios académicos y administrativos. |
+| 🚻 | **Baños** | Servicios sanitarios disponibles en el campus. |
+| 🚪 | **Porterías** | Entradas principales y secundarias. |
+| 🚗 | **Parqueaderos** | Zonas de estacionamiento. |
+| 🌳 | **Jardines** | Zonas verdes y espacios al aire libre. |
+| ⚽ | **Deportes** | Canchas y zonas deportivas. |
+
+Para abrir una categoría, toca dos veces sobre ella. TalkBack confirmará: *"Abriendo Cafeterías"*.
+
+> La cuadrícula se adapta al tamaño de tu pantalla: muestra **2, 3 o 4 columnas** dependiendo del ancho disponible, de modo que las categorías sean siempre cómodas de tocar.
+
+## 5. Cómo elegir un destino
+
+### 5.1 Desde una categoría
+
+Al abrir una categoría llegas a la pantalla **"Lista de [categoría]"**. TalkBack anunciará:
+
+> *"Lista de Cafeterías. Desliza para explorar los lugares. Toca dos veces para seleccionar."*
+
+Y enseguida leerá automáticamente, por grupos de seis lugares, los nombres disponibles. Si la categoría tiene más de seis lugares, puedes pedir el siguiente grupo con el botón **"Escuchar opciones de nuevo"**.
+
+Cada lugar de la lista muestra:
+- Nombre.
+- Descripción corta.
+- Distancia desde tu ubicación.
+
+Para seleccionar un destino:
+
+1. Recorre la lista deslizando con un dedo o saltando entre elementos con TalkBack.
+2. Toca dos veces sobre el lugar deseado. Sentirás una vibración suave de selección y TalkBack confirmará: *"Seleccionado: [nombre]. Toca Confirmar al final para continuar."*
+3. Al final de la pantalla aparecen ahora cuatro botones:
+   - **"Escuchar opciones de nuevo"** — repite el grupo siguiente de la lista.
+   - **"Escuchar información"** — lee por voz el tipo de lugar, descripción corta y horario.
+   - **"Ver información detallada"** — abre una pantalla con secciones ampliadas (servicios, accesibilidad, descripción extendida) que puedes recorrer con los botones **"Anterior"** y **"Siguiente"**.
+   - **"Confirmar"** — botón verde grande. Toca dos veces para iniciar la navegación. Sentirás una vibración fuerte que confirma el inicio.
+
+Si la fuente del sistema está configurada en tamaño grande, Ori reorganiza los botones para que ninguno quede oculto fuera de pantalla.
+
+### 5.2 Desde "Cerca de ti"
+
+Si quieres ir a uno de los lugares más cercanos, no necesitas pasar por categorías:
+
+1. Toca dos veces directamente sobre el lugar en la sección "Cerca de ti" de la pantalla principal, **o**
+2. Toca **"Ver más opciones cercanas"** para ver una lista de los 10 lugares más próximos, ordenados por distancia, y selecciona desde allí siguiendo el mismo flujo de la sección 5.1.
+
+### 5.3 Validaciones automáticas al iniciar la ruta
+
+Antes de generar la ruta, Ori valida tres condiciones. Si alguna no se cumple, escucharás un mensaje claro:
+
+- **GPS no disponible:** *"No se pudo generar la ruta. Ubicación actual no disponible."* Solución: activa el GPS y espera unos segundos.
+- **Estás fuera del campus:** *"No puedes iniciar navegación fuera del área del campus."* Solución: acércate al campus EAFIT antes de iniciar.
+- **El destino no está dentro del campus:** *"El destino seleccionado no está dentro del área del campus."*
+- **Ya estás en el destino:** *"Ya estás dentro de [lugar]."* No se genera ruta porque no hay desplazamiento necesario.
+
+## 6. Durante la navegación
+
+Una vez confirmado el destino, Ori abre la pantalla del **mapa de navegación**. Aunque la pantalla muestra el mapa del campus, **no necesitas verla**: toda la información se entrega por voz y vibración.
+
+### 6.1 Qué escuchas
+- **Inicio de navegación:** *"Navegación iniciada hacia [destino]."* Acompañado de un **pulso de vibración largo**.
+- **Instrucciones de giro:** *"En 15 metros, gira a la derecha."* Acompañadas de un **patrón corto + largo** de vibración.
+- **Referencias del entorno:** *"Estás pasando junto a Bloque 19."* Para reforzar tu mapa mental.
+- **Confirmaciones periódicas de progreso** (cada cierto tiempo): *"Vas correctamente por la ruta. Próxima indicación en 30 metros. Faltan 120 metros para llegar a [destino]."* Esta función puede activarse o desactivarse desde el botón de configuración del mapa.
+- **Recalculación automática** si te desvías: *"Te has alejado de la ruta. Recalculando."* Seguida de la nueva instrucción, con **dos pulsos medios** de vibración.
+- **Llegada al destino:** *"Has llegado a [destino]. Navegación finalizada."* Acompañada de **tres pulsos** de vibración como celebración de llegada.
+
+### 6.2 Patrones de vibración
+
+| Evento | Patrón de vibración |
+|--------|---------------------|
+| Inicio de navegación | Un pulso largo |
+| Instrucción de giro | Corto + largo |
+| Ruta recalculada | Dos pulsos medios |
+| Llegada al destino | Tres pulsos |
+| Error o sin ruta | Dos pulsos rápidos |
+| Selección de un elemento | Un pulso suave |
+
+### 6.3 Controles disponibles en la pantalla de navegación
+
+Durante la navegación, en la parte superior verás la indicación actual y la distancia restante al destino. El mapa de abajo es solo visual (no responde a gestos), pero **puedes tocar cualquier parte de la pantalla por debajo del encabezado** para que la aplicación **repita la indicación actual**. Esto es útil si no escuchaste bien o quieres confirmar la próxima maniobra.
+
+Los controles disponibles son:
+
+- **Tocar la pantalla** (área debajo del encabezado): repite la última indicación por voz. TalkBack también anunciará la indicación cuando enfoques esta zona.
+- **Pausar / Reanudar navegación**: la voz se detiene cuando pausas, y al reanudar Ori repite la instrucción actual *"Navegación reanudada. [instrucción]"*. La pausa también desactiva el seguimiento de tu ubicación, así que la app no anunciará nada mientras esté en pausa.
+- **Configuración de guía** (dentro de la pantalla de navegación): permite **activar o desactivar las confirmaciones periódicas** de progreso. Por defecto están activadas.
+- **Finalizar navegación** (botón con flecha hacia atrás en la esquina superior izquierda del encabezado): detiene la navegación actual y regresa a la pantalla principal. TalkBack lo lee como *"Finalizar navegación. Detiene la navegación y regresa."*
+- **Detener voz** (en la tarjeta verde de la pantalla principal, mientras navegas): silencia los anuncios de voz sin detener el seguimiento de la ruta.
+
+> Al llegar al destino, Ori muestra un diálogo de celebración con un ícono animado, acompañado por **tres pulsos de vibración** y la voz: *"Has llegado a [destino]. Navegación finalizada."* El diálogo se cierra solo después de aproximadamente un segundo y regresas a la pantalla principal.
+
+### 6.4 Recomendaciones de uso durante el recorrido
+- Lleva el celular en la mano si te resulta cómodo, para sentir mejor las vibraciones y poder tocar la pantalla para repetir la indicación cuando lo necesites. Las pruebas con usuarios reales mostraron que esta posición resulta natural y permite recibir las instrucciones con claridad.
+- Si los anuncios de TalkBack y los de Ori se superponen, puedes desactivar momentáneamente las confirmaciones periódicas desde el menú de configuración de guía.
+- Si percibes que la ruta no corresponde a lo que esperabas, simplemente sigue caminando: el recalculo automático ajustará la ruta cuando detecte que te has alejado más de 22 metros del trayecto sugerido.
+- Si necesitas pausar el recorrido (por ejemplo, para hablar con alguien o atender otra cosa), usa la pausa en lugar de cerrar la app: así no perderás el progreso.
+
+## 7. Cómo se ve la app (referencia visual para acompañantes y personal de apoyo)
+
+Esta sección está pensada como guía visual para personas con visión total que apoyan al usuario. Los usuarios con discapacidad visual pueden saltarla.
+
+### 7.1 Pantalla de bienvenida
+
+Fondo azul oscuro, ícono de navegación, botón azul medio *"Iniciar navegación"* al centro y botón secundario *"Ayuda"* debajo.
+
+### 7.2 Búsqueda y selección de ruta
+
+Encabezado con la ubicación actual, sección "Cerca de ti" con tarjetas tocables y cuadrícula de categorías.
+
+### 7.3 Llegada al destino
+
+Vista que se muestra al finalizar la navegación. Acompañada por la voz *"Has llegado a [destino]"* y tres pulsos de vibración.
+
+### 7.4 Diagrama del flujo principal
+
+Primer uso (todos los pasos), siguientes usos (solo desde "Pantalla principal"):
+
+```
+Tutorial inicial ──► Validación de compatibilidad ──► Bienvenida ──► Permisos
+       (HU-27)              (HU-21)
+                                                                       │
+                                                                       ▼
+                                                              Pantalla principal
+                                                          (encabezado de ubicación,
+                                                           Cerca de ti, Exploración,
+                                                              7 categorías)
+                                                                       │
+                                  ┌────────────────────────────────────┼────────────────────────────┐
+                                  ▼                                    ▼                            ▼
+                          Cerca de ti                              Categorías                  Más cercanos
+                                  │                                    │                            │
+                                  └────────────────────────────────────┼────────────────────────────┘
+                                                                       ▼
+                                                              Lista de lugares
+                                                                       │
+                                                                       ▼
+                                                             Información del lugar
+                                                              (básica / detallada)
+                                                                       │
+                                                                       ▼
+                                                                  Confirmar
+                                                                       │
+                                                                       ▼
+                                                  Pantalla de navegación con guía
+                                                  (voz + vibración + recálculo
+                                                  + pausar/reanudar
+                                                  + tocar para repetir indicación)
+                                                                       │
+                                                                       ▼
+                                                            Llegada al destino
+                                                            (3 pulsos + anuncio
+                                                            + diálogo de celebración)
+```
+
+## 8. Solución a problemas frecuentes
+
+| Situación | Qué escucharás | Qué hacer |
+|-----------|----------------|-----------|
+| Validación de compatibilidad falla por GPS | *"GPS no disponible."* y diálogo *"Componentes necesarios no disponibles"* | Activa el GPS desde la barra de notificaciones de Android y toca **"Reintentar"**. |
+| Validación de compatibilidad falla por TTS | *"Voz no disponible."* y diálogo *"Componentes necesarios no disponibles"* | Instala **Google Text-to-Speech** desde Play Store y asegúrate de que esté configurado en español. Luego toca **"Reintentar"**. |
+| Vibración no disponible | *"Vibración no disponible. No habrá feedback háptico."* | Es solo una advertencia. Verifica que la vibración esté activada en Ajustes → Sonido y vibración. |
+| TalkBack desactivado | *"TalkBack desactivado. La app sigue funcionando."* | Advertencia. Si quieres usar lector de pantalla, actívalo en Ajustes → Accesibilidad → TalkBack. |
+| GPS desactivado en uso normal | *"GPS desactivado. Activa el GPS para navegar."* | Activa el GPS desde la barra de notificaciones de Android. |
+| Permiso de ubicación bloqueado | *"Permiso denegado. Activa la ubicación en ajustes."* | Ve a Ajustes → Apps → CampusGuía → Permisos → Ubicación. |
+| Estás fuera del campus | *"No puedes iniciar navegación fuera del área del campus."* | Acércate a la Universidad EAFIT antes de seleccionar destino. |
+| No se generó ruta | *"No se pudo generar una ruta conectada."* | Selecciona un destino diferente o muévete a un punto más céntrico. |
+| TalkBack lee dos veces los mismos textos | — | Verifica que solo tengas un motor de voz activo en Android (Ajustes → Accesibilidad → Texto a voz). |
+| La interfaz se ve cortada con fuente grande | — | Ori adapta el tamaño automáticamente. Si persiste, reduce ligeramente el tamaño de fuente del sistema. |
+| El celular no vibra al llegar | — | Verifica que la vibración esté activada en Ajustes → Sonido y vibración. |
+| Quieres volver a ver el tutorial | — | En la pantalla de bienvenida (cuando aún no has tocado "Iniciar navegación") toca **"Ayuda"** y selecciona **"Repetir tutorial"**. |
+| Necesitas pausar el recorrido | — | Usa el control de **Pausar / Reanudar navegación** dentro de la pantalla de navegación. |
+
+## 9. Glosario rápido
+
+- **Categoría:** agrupación de lugares por tipo (cafeterías, bloques, baños, porterías, parqueaderos, jardines, deportes).
+- **Destino:** lugar al que quieres llegar.
+- **Ruta:** secuencia de instrucciones que Ori genera para ir desde tu ubicación actual hasta el destino.
+- **Recalcular:** cuando te has alejado del trayecto, Ori genera una nueva ruta automáticamente.
+- **TalkBack:** lector de pantalla nativo de Android. Ori es totalmente compatible con él.
+- **TTS (texto a voz):** motor de Android que convierte texto en voz. Ori necesita uno en español; Google Text-to-Speech es el más común.
+- **Patrón de vibración:** secuencia de pulsos cortos o largos que comunican un evento específico.
+- **Cerca de ti:** sección de la pantalla principal con los tres lugares más próximos a tu ubicación.
+- **Modo Exploración:** modo opcional que anuncia los lugares por los que pasas mientras caminas, sin necesidad de iniciar una navegación.
+- **Tutorial:** introducción de 6 pasos que aparece la primera vez que abres la app, accesible desde "Ayuda → Repetir tutorial".
+- **Validación de compatibilidad:** pantalla que aparece la primera vez para confirmar que tu dispositivo tiene GPS, voz, vibración y TalkBack.
+- **Pausar / Reanudar:** controles para detener temporalmente y luego continuar una navegación sin perderla.
+
+## 10. Soporte
+
+Si encuentras un problema o tienes una sugerencia para mejorar Ori, contacta al equipo del proyecto a través del repositorio del proyecto en GitHub: <https://github.com/knmuhamado/Ori> o a través de los integrantes del equipo listados en el Sprint 0.
 
 # Despliegue de la aplicación 
 
