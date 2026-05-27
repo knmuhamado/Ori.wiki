@@ -484,8 +484,11 @@ Las pruebas estuvieron enfocadas en evaluar:
 * comprensión de puntos de referencia,
 * y experiencia general del usuario durante los recorridos.
 
-<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/fb1c8a4f-7905-4fe1-a683-a5f87b60bfa2" />
-<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/d44efd62-2041-487b-8410-4416c74eb0b6" />
+<img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/fb1c8a4f-7905-4fe1-a683-a5f87b60bfa2" />
+
+
+<img width="550" height="700" alt="image" src="https://github.com/user-attachments/assets/6c1ffc2c-3e51-4498-82fd-8607182038a9" />
+
 
 ## Pruebas de usabilidad
 
