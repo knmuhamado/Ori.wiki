@@ -398,6 +398,284 @@ El repositorio también incluye:
 
 # Informe extra
 
+# Informe de Cierre del Proyecto — Ori
+
+# Introducción
+
+Ori es una aplicación móvil accesible orientada a apoyar la navegación de personas con discapacidad visual dentro de entornos universitarios. El proyecto fue desarrollado como un MVP funcional enfocado en accesibilidad, navegación guiada y orientación dentro del campus mediante tecnologías móviles.
+
+Durante el desarrollo se implementaron funcionalidades relacionadas con generación de rutas, navegación accesible, integración con GPS, puntos de interés, información sonora y herramientas administrativas para gestión de mapas.
+
+El presente informe resume el estado final del proyecto, las funcionalidades implementadas, resultados de pruebas, estado de riesgos y recomendaciones derivadas del proceso de desarrollo.
+
+# 1. Resumen Ejecutivo de Funcionalidades Finales Implementadas
+
+El desarrollo del proyecto Ori se realizó a lo largo de tres sprints, consolidando progresivamente un MVP funcional enfocado en navegación accesible dentro del campus universitario para personas con discapacidad visual.
+
+Las funcionalidades implementadas fueron las siguientes:
+
+---
+
+## Sprint 1 — Funcionalidades base de navegación accesible
+
+Durante el Sprint 1 se desarrollaron las funcionalidades fundamentales del sistema de navegación:
+
+* HU-01 — Interfaz inicial accesible y amigable
+* HU-02 — Gestión accesible de permisos del sistema
+* HU-03 — Ubicación GPS en tiempo real
+* HU-04 — Selección accesible de destino
+* HU-05 — Generación de rutas accesibles
+* HU-06 — Navegación guiada con instrucciones por voz (TTS)
+* HU-07 — Confirmación háptica al llegar al destino
+* HU-08 — Compatibilidad total con lector de pantalla (TalkBack)
+* HU-09 — Integración del mapa oficial del campus
+
+Estas funcionalidades permitieron establecer la base del sistema de orientación accesible, integrando navegación guiada, accesibilidad mediante TalkBack y generación de rutas dentro del campus.
+
+---
+
+## Sprint 2 — Mejoras de navegación y experiencia contextual
+
+Durante el Sprint 2 se fortaleció la experiencia de navegación mediante funcionalidades orientadas a precisión, orientación contextual y asistencia durante el recorrido:
+
+* HU-10 — Detección y corrección automática de desviación de ruta
+* HU-11 — Cálculo dinámico de distancia restante
+* HU-12 — Confirmaciones periódicas de progreso en la ruta
+* HU-13 — Exploración de puntos de interés cercanos (POIs)
+* HU-14 — Consulta de información básica de destinos
+* HU-15 — Visualización de información ampliada de lugares
+* HU-16 — Información sonora de puntos de referencia durante el recorrido
+
+Estas funcionalidades mejoraron la capacidad del sistema para adaptarse al recorrido del usuario y proporcionar información contextual accesible durante la navegación.
+
+---
+
+## Sprint 3 — Escalabilidad, administración y control de navegación
+
+Durante el Sprint 3 se implementaron funcionalidades enfocadas en escalabilidad del sistema, administración de información y mejoras en accesibilidad y control de navegación:
+
+* HU-21 — Validación de compatibilidad básica del dispositivo
+* HU-23 — Soporte multi-campus
+* HU-24 — Carga administrativa de mapas
+* HU-25 — Gestión administrativa de POIs y metadatos
+* HU-26 — Sistema accesible de manejo de errores
+* HU-27 — Tutorial accesible inicial
+* HU-28 — Pausar, reanudar o finalizar navegación
+* HU-29 — Repetición de la última instrucción por comando
+
+Estas funcionalidades permitieron ampliar el alcance del sistema, mejorar la administración de contenido y fortalecer la accesibilidad y control durante la experiencia de navegación.
+
+En conjunto, los tres sprints permitieron consolidar un MVP funcional enfocado en orientación accesible, navegación asistida y experiencia inclusiva dentro de entornos universitarios.
+
+---
+
+# 2. Evidencias de Pruebas y Calidad
+
+## Evidencias de pruebas y calidad
+
+Durante el desarrollo del proyecto se realizaron principalmente pruebas de usabilidad y validaciones funcionales del MVP en dispositivos Android reales.
+
+Las pruebas estuvieron enfocadas en evaluar:
+
+* accesibilidad de la interfaz,
+* funcionamiento de la navegación,
+* claridad de instrucciones por voz,
+* interacción mediante TalkBack,
+* comprensión de puntos de referencia,
+* y experiencia general del usuario durante los recorridos.
+
+[Imagen de pruebas de usabilidad]
+
+
+## Pruebas de usabilidad
+
+Se diseñó y ejecutó un protocolo de pruebas de usabilidad con usuarios, simulando recorridos reales dentro del campus universitario.
+
+Durante las pruebas se evaluaron aspectos como:
+
+* facilidad de orientación,
+* identificación de botones y destinos,
+* claridad de instrucciones,
+* tiempos de respuesta,
+* uso de TalkBack,
+* y comprensión de información contextual.
+
+Los usuarios realizaron recorridos guiados utilizando la aplicación mientras el equipo registraba:
+
+* errores,
+* dudas,
+* tiempo de recorrido,
+* comportamiento de la navegación,
+* y comentarios generales sobre la experiencia.
+
+[Imagen del protocolo de pruebas]
+
+
+## Resultados obtenidos
+
+Los resultados mostraron que:
+
+* la navegación guiada fue funcional en recorridos controlados,
+* los usuarios lograron identificar botones y destinos mediante TalkBack,
+* las instrucciones por voz fueron comprensibles,
+* y la interacción general con la aplicación fue positiva.
+
+También se identificaron oportunidades de mejora relacionadas con:
+
+* precisión del GPS,
+* orientación inicial en algunos recorridos,
+* retrasos ocasionales en instrucciones,
+* y estabilidad de ciertas funciones contextuales.
+
+Estos hallazgos permitieron corregir errores y mejorar progresivamente el MVP durante los distintos sprints.
+
+[Imagen de resultados o evidencias]
+
+
+
+# 3. Informe Final de Riesgos
+
+## Riesgos mitigados parcialmente
+
+### Baja precisión del GPS
+
+El sistema presentó limitaciones relacionadas con la precisión de ubicación en determinados puntos del campus.
+
+Mitigación aplicada:
+
+* recalculo dinámico de rutas,
+* confirmaciones periódicas,
+* y validaciones de ubicación.
+
+Riesgo residual tolerado:
+
+* posibles variaciones en precisión debido a limitaciones externas del GPS.
+
+
+### Fallos en rutas
+
+Durante el desarrollo se identificaron escenarios donde la navegación podía presentar desviaciones o inconsistencias.
+
+Mitigación aplicada:
+
+* corrección automática de desviaciones,
+* pruebas E2E,
+* y validaciones funcionales.
+
+Riesgo residual tolerado:
+
+* posibles inconsistencias en rutas complejas o zonas con baja señal.
+
+
+### Fallos en instrucciones TTS
+
+Se detectaron retrasos en algunas instrucciones por voz.
+
+Mitigación aplicada:
+
+* optimización de llamadas de audio,
+* pruebas de integración,
+* y repetición manual de instrucciones.
+
+Riesgo residual tolerado:
+
+* retrasos dependiendo del rendimiento del dispositivo.
+
+
+### Dependencia de APIs externas
+
+La aplicación depende de servicios externos para ubicación y mapas.
+
+Mitigación aplicada:
+
+* validaciones de conectividad,
+* control de errores,
+* y manejo básico de fallos.
+
+Riesgo residual tolerado:
+
+* interrupciones temporales relacionadas con conectividad o servicios externos.
+
+
+### Rendimiento y batería
+
+El uso continuo de GPS y audio puede aumentar el consumo de batería.
+
+Mitigación aplicada:
+
+* optimización de frecuencia de actualización,
+* y validación de rendimiento.
+
+Riesgo residual tolerado:
+
+* consumo elevado en recorridos largos.
+
+
+# 4. Métricas del Proyecto
+
+## Métricas de desarrollo
+
+* 3 sprints de desarrollo completados
+* 16+ historias de usuario implementadas
+* 33 pruebas automáticas ejecutadas
+* múltiples casos de prueba funcionales ejecutados
+* integración de pruebas de accesibilidad y usabilidad
+
+## Métricas de calidad
+
+* cobertura de funcionalidades principales del MVP
+* validación de happy paths y flujos alternativos
+* integración de pruebas de regresión
+* reducción de errores detectados entre sprints
+
+
+
+## Métricas de accesibilidad
+
+* compatibilidad con TalkBack validada
+* navegación accesible implementada
+* instrucciones por voz funcionales
+* tutorial accesible disponible
+
+
+
+# 5. Recomendaciones
+
+Como resultado del desarrollo y pruebas realizadas, se identifican las siguientes recomendaciones para futuras versiones del proyecto:
+
+## Mejoras técnicas
+
+* mejorar precisión del sistema de ubicación,
+* optimizar tiempos de respuesta del TTS,
+* implementar mapas offline,
+* fortalecer manejo de errores de conectividad,
+* y mejorar rendimiento en dispositivos de gama baja.
+
+## Mejoras de despliegue
+
+* implementar despliegue automatizado,
+* integrar CI/CD,
+* publicar la aplicación en una tienda oficial,
+* y automatizar pruebas continuas.
+
+## Mejoras de accesibilidad
+
+* ampliar comandos por voz,
+* agregar personalización de instrucciones,
+* mejorar orientación inicial,
+* y continuar realizando pruebas con usuarios reales.
+
+# Conclusión
+
+Ori logró consolidarse como un MVP funcional enfocado en accesibilidad y navegación asistida dentro de entornos universitarios.
+
+El proyecto permitió implementar funcionalidades clave relacionadas con orientación accesible, integración con GPS, navegación guiada y soporte para usuarios con discapacidad visual.
+
+Además, el desarrollo incorporó procesos de calidad mediante pruebas automáticas, pruebas funcionales y pruebas de usabilidad, permitiendo detectar y corregir errores durante el proceso.
+
+Aunque existen riesgos residuales y oportunidades de mejora, el proyecto alcanzó los objetivos planteados para el MVP y estableció una base sólida para futuras iteraciones y expansión del sistema.
+
+
 # Evidencias ceremonias
 
 Link: https://drive.google.com/drive/folders/1PzDrFxb7Uyqv5RHvpc8tjG-xwLtt82nu?usp=drive_link
