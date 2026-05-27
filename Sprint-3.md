@@ -4,7 +4,19 @@
 
 ### Análisis 
 
+El análisis de viabilidad de Ori considera dos dimensiones: técnica y operativa, evaluadas con la información acumulada a lo largo del proyecto.
+
+**Viabilidad técnica.** Ori fue construido sobre un stack tecnológico maduro y gratuito (Flutter con `geolocator`, `flutter_map`, `flutter_tts`, `flutter_compass` e integración nativa con TalkBack), apoyado en datos cartográficos propios del campus EAFIT empaquetados como assets (`campus_eafit.geojson`, `campus_eafit.mbtiles` y un grafo de rutas en JSON). Durante el Sprint 1 se validó el MVP completo con pruebas funcionales, en el Sprint 2 se ampliaron funcionalidades y se incorporó una estrategia de pruebas multinivel (unitarias, integración y E2E), y en el Sprint 3 las pruebas de usabilidad con integrantes de la Fundación Waima confirmaron que las funcionalidades críticas operan correctamente con usuarios reales dentro del campus. Los hallazgos detectados —adaptación a tamaños de fuente accesibles, etiquetado para TalkBack, notificación háptica y sonora al llegar al destino, y mejoras de orientación— fueron corregidos y revalidados. Adicionalmente, los riesgos altos identificados en el Sprint 2 (GPS, APIs externas, TTS, seguridad) cuentan con mitigaciones efectivas implementadas, y el despliegue mediante APK firmado es suficiente para el alcance académico del proyecto.
+
+**Viabilidad operativa.** El equipo está conformado por cinco integrantes con roles definidos, trabajando bajo Scrum con ceremonias documentadas, Git Flow y análisis estático con `flutter_lints`. En el plano financiero, el presupuesto pre-operación de 12.460.000 COP y el costo operativo de 1.275.000 COP/mes en costos fijos más 750 COP por usuario/mes son sostenibles bajo un modelo de patrocinio institucional. El proyecto ya cuenta con la Fundación Waima como aliado activo para validación continua, y las universidades y organizaciones de inclusión se identifican como patrocinadores potenciales. Las limitaciones actuales —alcance circunscrito a EAFIT, distribución por APK en lugar de Google Play— son consecuencias deliberadas del alcance académico y no obstáculos estructurales.
+
+El análisis demuestra que el proyecto es viable tanto técnica como operativamente: el producto existe, funciona, fue validado con el público objetivo, y dispone de un equipo, un modelo de costos y aliados que permiten sostenerlo.
+
 ### Conclusión 
+
+**Ori es un proyecto viable.** La conclusión es coherente con el análisis de viabilidad y costo-beneficio: con una inversión inicial, el producto entrega un beneficio social directo —movilidad autónoma, segura y digna para personas con discapacidad visual dentro del campus universitario— que no es cubierto por alternativas generalistas (Google Maps) ni por soluciones especializadas internacionales (Lazarillo, BlindSquare).
+
+Para hacerlo real más allá del alcance académico, se requiere: Implementar las mejoras propuestas para un futuro, publicar la aplicación en Google Play Console, formalizar convenios de patrocinio con la Universidad EAFIT, 4U y la Fundación Waima, concretar el registro de propiedad intelectual previsto, y ampliar la validación con una muestra mayor de usuarios y un piloto en una segunda universidad. Cumpliendo con estas acciones, el proyecto puede transitar de manera ordenada desde un MVP académico validado hacia un producto sostenible y escalable.
 
 # Resultados Pruebas de Usabilidad
 
