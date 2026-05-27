@@ -387,13 +387,19 @@ Esta sección está pensada como guía visual para personas con visión total qu
 
 ### 7.1 Pantalla de bienvenida
 
+<img width="339" height="741" alt="Screenshot 2026-05-27 164644" src="https://github.com/user-attachments/assets/fc8a37fd-7837-43c8-95e9-00e329237f5d" />
+
 Fondo azul oscuro, ícono de navegación, botón azul medio *"Iniciar navegación"* al centro y botón secundario *"Ayuda"* debajo.
 
 ### 7.2 Búsqueda y selección de ruta
 
+<img width="335" height="738" alt="Screenshot 2026-05-27 164718" src="https://github.com/user-attachments/assets/92a7ce76-c53f-48bd-b0b3-593aee826e78" />
+
 Encabezado con la ubicación actual, sección "Cerca de ti" con tarjetas tocables y cuadrícula de categorías.
 
 ### 7.3 Llegada al destino
+
+<img width="335" height="740" alt="Screenshot 2026-05-27 165013" src="https://github.com/user-attachments/assets/e1cfcfaa-010b-4249-8b26-9e855efcf69d" />
 
 Vista que se muestra al finalizar la navegación. Acompañada por la voz *"Has llegado a [destino]"* y tres pulsos de vibración.
 
